@@ -1,0 +1,1001 @@
+phone_name,brand,ram,storage,processor,release_year,price,currency,store_name,country,timestamp
+Apple iPhone 14 Pro,Apple,16.0,1024,Snapdragon 778G,2022,4316,AED,Jumbo Electronics,UAE,2025-05-29 04:55:02
+Vivo V27,Vivo,8.0,256,Exynos 2200,2022,949,AED,Sharaf DG,UAE,2025-04-07 04:55:02
+Realme GT Neo 5,Realme,4.0,64,A16 Bionic,2023,496,AED,Noon,UAE,2025-07-25 04:55:02
+Apple iPhone 14 Pro,Apple,,1024,Snapdragon 8 Gen 2,2023,5413,AED,Sharaf DG,UAE,2026-03-10 04:55:02
+Realme 11 Pro+,Realme,16.0,1024,Exynos 2200,2023,3838,AED,Noon,UAE,2025-04-18 04:55:02
+Samsung Galaxy Z Fold5,Samsung,,512,Exynos 2200,2024,3024,AED,Jumbo Electronics,UAE,2025-04-27 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Exynos 2200,2021,403,AED,Jumbo Electronics,UAE,2026-01-09 04:55:02
+Realme 11 Pro+,Realme,4.0,64,A17 Pro,2024,602,AED,Amazon AE,UAE,2026-01-18 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,256,Exynos 2200,2023,1463,AED,Jumbo Electronics,UAE,2026-01-23 04:55:02
+Oppo Reno 10,Oppo,16.0,512,A16 Bionic,2023,2631,AED,Noon,UAE,2025-08-04 04:55:02
+Samsung Galaxy A54,Samsung,16.0,256,Snapdragon 8 Gen 2,2024,3044,AED,Noon,UAE,2025-05-05 04:55:02
+Realme 11 Pro+,Realme,16.0,512,Exynos 2200,2024,3204,AED,Sharaf DG,UAE,2025-05-30 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,A16 Bionic,2022,1390,AED,Jumbo Electronics,UAE,2025-08-30 04:55:02
+Apple iPhone 13,Apple,16.0,512,A17 Pro,2023,3656,AED,Noon,UAE,2025-04-28 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,512,Exynos 2200,2023,2134,AED,Sharaf DG,UAE,2025-12-23 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,256,Dimensity 9200,2021,1702,AED,Amazon AE,UAE,2025-12-30 04:55:02
+Realme 11 Pro+,Realme,6.0,64,Exynos 2200,2021,423,AED,Jumbo Electronics,UAE,2025-10-13 04:55:02
+Realme 11 Pro+,Realme,12.0,256,Dimensity 9200,2023,1644,AED,Noon,UAE,2026-01-07 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,1024,Snapdragon 778G,2021,22930,AED,Jumbo Electronics,UAE,2026-01-18 04:55:02
+Realme 11 Pro+,Realme,,512,Dimensity 9200,2022,2162,AED,Sharaf DG,UAE,2025-07-08 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,,128,Snapdragon 8 Gen 2,2021,522,AED,Noon,UAE,2025-09-29 04:55:02
+Vivo Y36,Vivo,6.0,64,A16 Bionic,2024,7690,AED,Jumbo Electronics,UAE,2026-03-11 04:55:02
+Realme C55,Realme,8.0,256,Snapdragon 778G,2024,1560,AED,Noon,UAE,2026-03-09 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,128,A16 Bionic,2021,789,AED,Noon,UAE,2025-09-24 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,A17 Pro,2022,653,AED,Jumbo Electronics,UAE,2025-08-10 04:55:02
+Realme 11 Pro+,Realme,12.0,1024,Dimensity 9200,2023,3203,AED,Jumbo Electronics,UAE,2025-06-15 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,Snapdragon 8 Gen 2,2024,1707,AED,Jumbo Electronics,UAE,2026-01-19 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,,128,A16 Bionic,2021,416,AED,Noon,UAE,2026-02-19 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,A17 Pro,2021,782,AED,Sharaf DG,UAE,2025-11-14 04:55:02
+Realme 11 Pro+,Realme,4.0,128,Snapdragon 778G,2022,524,AED,Noon,UAE,2026-01-14 04:55:02
+Vivo V27,Vivo,,1024,Dimensity 9200,2022,3343,AED,Noon,UAE,2025-10-02 04:55:02
+Vivo Y36,Vivo,4.0,128,Snapdragon 778G,2024,759,AED,Sharaf DG,UAE,2025-07-19 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,128,A17 Pro,2022,637,AED,Sharaf DG,UAE,2025-11-23 04:55:02
+Vivo V27,Vivo,12.0,256,Snapdragon 8 Gen 2,2023,1416,AED,Amazon AE,UAE,2026-02-24 04:55:02
+Oppo Reno 10,Oppo,12.0,1024,Snapdragon 8 Gen 2,2023,3130,AED,Amazon AE,UAE,2025-06-19 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,A16 Bionic,2023,14950,AED,Jumbo Electronics,UAE,2025-12-15 04:55:02
+Realme 11 Pro+,Realme,16.0,512,A17 Pro,2023,2519,AED,Amazon AE,UAE,2026-02-08 04:55:02
+Vivo X90 Pro,Vivo,6.0,64,A17 Pro,2021,400,AED,Noon,UAE,2026-02-27 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,128,Exynos 2200,2024,915,AED,Jumbo Electronics,UAE,2025-05-09 04:55:02
+Apple iPhone 13,Apple,4.0,128,Snapdragon 778G,2022,803,AED,Sharaf DG,UAE,2025-12-22 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,512,Exynos 2200,2024,2333,AED,Jumbo Electronics,UAE,2025-05-12 04:55:02
+Realme GT Neo 5,Realme,,512,A16 Bionic,2023,2349,AED,Noon,UAE,2025-04-25 04:55:02
+Vivo Y36,Vivo,8.0,128,A17 Pro,2021,648,AED,Sharaf DG,UAE,2025-12-28 04:55:02
+Oppo Reno 10,Oppo,16.0,512,Dimensity 9200,2022,1925,AED,Amazon AE,UAE,2025-07-14 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,1024,Exynos 2200,2023,3929,AED,Jumbo Electronics,UAE,2025-12-05 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,A17 Pro,2024,13970,AED,Sharaf DG,UAE,2025-06-04 04:55:02
+Apple iPhone 13,Apple,8.0,128,Dimensity 9200,2022,1140,AED,Noon,UAE,2025-03-16 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,256,Snapdragon 778G,2021,1167,AED,Jumbo Electronics,UAE,2025-11-18 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,Snapdragon 778G,2021,788,AED,Noon,UAE,2025-09-09 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Exynos 2200,2021,409,AED,Sharaf DG,UAE,2025-06-01 04:55:02
+Vivo Y36,Vivo,12.0,1024,Snapdragon 778G,2021,2030,AED,Sharaf DG,UAE,2025-12-29 04:55:02
+Realme 11 Pro+,Realme,4.0,128,A17 Pro,2022,497,AED,Sharaf DG,UAE,2025-04-21 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,512,A17 Pro,2021,1769,AED,Sharaf DG,UAE,2025-11-11 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Exynos 2200,2022,400,AED,Amazon AE,UAE,2025-05-30 04:55:02
+Samsung Galaxy S23,Samsung,12.0,512,Dimensity 9200,2024,3475,AED,Noon,UAE,2025-08-21 04:55:02
+Apple iPhone 15,Apple,12.0,512,Dimensity 9200,2021,2192,AED,Noon,UAE,2026-01-23 04:55:02
+Realme C55,Realme,4.0,128,Exynos 2200,2024,733,AED,Noon,UAE,2025-10-24 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,64,Dimensity 9200,2021,448,AED,Sharaf DG,UAE,2025-06-19 04:55:02
+Apple iPhone 13,Apple,4.0,128,Snapdragon 8 Gen 2,2022,751,AED,Jumbo Electronics,UAE,2025-04-01 04:55:02
+Oppo Reno 10,Oppo,8.0,256,Snapdragon 778G,2021,849,AED,Amazon AE,UAE,2025-05-30 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,512,A17 Pro,2022,2214,AED,Amazon AE,UAE,2025-10-23 04:55:02
+Samsung Galaxy S23,Samsung,6.0,128,Snapdragon 778G,2022,847,AED,Amazon AE,UAE,2025-08-16 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,128,Dimensity 9200,2022,725,AED,Noon,UAE,2025-10-03 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,64,A17 Pro,2023,864,AED,Jumbo Electronics,UAE,2025-08-27 04:55:02
+Apple iPhone 13,Apple,4.0,128,A16 Bionic,2024,1180,AED,Amazon AE,UAE,2025-12-25 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,1024,Snapdragon 778G,2022,5021,AED,Sharaf DG,UAE,2025-09-01 04:55:02
+Oppo Reno 10,Oppo,,512,Dimensity 9200,2023,2676,AED,Sharaf DG,UAE,2025-07-03 04:55:02
+Oppo A78,Oppo,8.0,128,Snapdragon 8 Gen 2,2023,9980,AED,Sharaf DG,UAE,2025-09-12 04:55:02
+Samsung Galaxy A54,Samsung,4.0,64,Snapdragon 778G,2022,456,AED,Noon,UAE,2025-12-01 04:55:02
+Vivo Y36,Vivo,4.0,64,A16 Bionic,2021,400,AED,Sharaf DG,UAE,2025-07-02 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,128,Snapdragon 8 Gen 2,2022,482,AED,Jumbo Electronics,UAE,2025-05-21 04:55:02
+Vivo V27,Vivo,6.0,128,Dimensity 9200,2022,622,AED,Sharaf DG,UAE,2025-04-23 04:55:02
+Oppo A78,Oppo,6.0,64,A17 Pro,2021,400,AED,Sharaf DG,UAE,2025-09-08 04:55:02
+Samsung Galaxy Z Fold5,Samsung,8.0,256,Dimensity 9200,2021,1123,AED,Jumbo Electronics,UAE,2025-05-13 04:55:02
+Oppo Reno 10,Oppo,12.0,256,Snapdragon 778G,2024,1716,AED,Jumbo Electronics,UAE,2025-11-17 04:55:02
+Oppo Reno 10,Oppo,6.0,128,Exynos 2200,2021,511,AED,Amazon AE,UAE,2025-06-23 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,6.0,64,A17 Pro,2022,511,AED,Amazon AE,UAE,2025-09-23 04:55:02
+Apple iPhone 15,Apple,4.0,128,Dimensity 9200,2022,844,AED,Sharaf DG,UAE,2025-06-14 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,Dimensity 9200,2021,400,AED,Sharaf DG,UAE,2025-06-23 04:55:02
+Vivo Y36,Vivo,8.0,128,A16 Bionic,2021,603,AED,Jumbo Electronics,UAE,2025-11-23 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,1024,Exynos 2200,2023,5279,AED,Noon,UAE,2025-06-23 04:55:02
+Oppo Reno 10,Oppo,6.0,128,Dimensity 9200,2023,811,AED,Jumbo Electronics,UAE,2026-03-13 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,256,Dimensity 9200,2022,2470,AED,Amazon AE,UAE,2025-12-11 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,A17 Pro,2021,1328,AED,Amazon AE,UAE,2025-12-03 04:55:02
+Oppo Reno 10,Oppo,4.0,64,A17 Pro,2021,400,AED,Amazon AE,UAE,2025-05-26 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,128,A17 Pro,2024,1060,AED,Noon,UAE,2026-01-12 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,256,Dimensity 9200,2024,1568,AED,Noon,UAE,2025-03-25 04:55:02
+Vivo V27,Vivo,6.0,64,Dimensity 9200,2021,434,AED,Sharaf DG,UAE,2025-04-25 04:55:02
+Vivo V27,Vivo,8.0,128,Snapdragon 778G,2022,793,AED,Amazon AE,UAE,2025-10-26 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,64,A17 Pro,2021,400,AED,Sharaf DG,UAE,2025-03-24 04:55:02
+Vivo V27,Vivo,12.0,512,Dimensity 9200,2023,2346,AED,Jumbo Electronics,UAE,2026-03-08 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,A16 Bionic,2021,465,AED,Sharaf DG,UAE,2025-06-21 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,512,Exynos 2200,2021,1582,AED,Amazon AE,UAE,2025-07-18 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,Exynos 2200,2022,983,AED,Noon,UAE,2025-12-26 04:55:02
+Oppo Reno 10,Oppo,4.0,64,A16 Bionic,2023,430,AED,Noon,UAE,2025-08-25 04:55:02
+Realme 11 Pro+,Realme,16.0,1024,Snapdragon 778G,2024,4558,AED,Sharaf DG,UAE,2025-07-18 04:55:02
+Realme 11 Pro+,Realme,12.0,1024,A17 Pro,2024,4222,AED,Sharaf DG,UAE,2025-09-28 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,512,Dimensity 9200,2023,2343,AED,Sharaf DG,UAE,2025-08-08 04:55:02
+Realme 11 Pro+,Realme,6.0,64,Exynos 2200,2022,519,AED,Amazon AE,UAE,2025-04-06 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,Dimensity 9200,2022,869,AED,Amazon AE,UAE,2025-06-23 04:55:02
+Oppo Reno 10,Oppo,8.0,256,Dimensity 9200,2024,1356,AED,Jumbo Electronics,UAE,2025-04-28 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,512,A17 Pro,2024,2325,AED,Amazon AE,UAE,2025-07-22 04:55:02
+Apple iPhone 13,Apple,4.0,64,Snapdragon 8 Gen 2,2021,471,AED,Noon,UAE,2025-09-23 04:55:02
+Vivo X90 Pro,Vivo,4.0,64,Snapdragon 8 Gen 2,2022,402,AED,Sharaf DG,UAE,2025-04-02 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,1024,Dimensity 9200,2023,3090,AED,Amazon AE,UAE,2025-05-14 04:55:02
+Vivo V27,Vivo,12.0,256,Snapdragon 8 Gen 2,2021,1070,AED,Noon,UAE,2025-04-13 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,512,Dimensity 9200,2023,2038,AED,Jumbo Electronics,UAE,2025-05-07 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,A16 Bionic,2022,1382,AED,Amazon AE,UAE,2026-01-18 04:55:02
+Oppo A78,Oppo,16.0,512,Exynos 2200,2024,2760,AED,Amazon AE,UAE,2025-07-02 04:55:02
+Apple iPhone 13,Apple,6.0,128,Snapdragon 8 Gen 2,2021,683,AED,Noon,UAE,2025-11-07 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,12.0,512,Exynos 2200,2024,3405,AED,Noon,UAE,2025-11-13 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,64,Snapdragon 8 Gen 2,2024,873,AED,Amazon AE,UAE,2025-04-18 04:55:02
+Vivo Y36,Vivo,16.0,256,A16 Bionic,2024,2234,AED,Sharaf DG,UAE,2026-03-11 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,Dimensity 9200,2022,4199,AED,Amazon AE,UAE,2025-05-15 04:55:02
+Vivo V27,Vivo,8.0,128,Snapdragon 778G,2023,900,AED,Noon,UAE,2025-04-12 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,128,A16 Bionic,2023,1227,AED,Jumbo Electronics,UAE,2025-04-14 04:55:02
+Realme C55,Realme,,128,A17 Pro,2022,716,AED,Noon,UAE,2025-05-24 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,64,A16 Bionic,2021,400,AED,Amazon AE,UAE,2025-10-18 04:55:02
+Realme 11 Pro+,Realme,8.0,256,A16 Bionic,2023,1186,AED,Jumbo Electronics,UAE,2026-02-26 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,1024,Dimensity 9200,2024,4140,AED,Sharaf DG,UAE,2025-03-20 04:55:02
+Apple iPhone 14 Pro,Apple,12.0,1024,Dimensity 9200,2021,3662,AED,Noon,UAE,2025-05-12 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,64,A17 Pro,2022,713,AED,Sharaf DG,UAE,2025-08-30 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,128,A17 Pro,2022,784,AED,Noon,UAE,2025-06-11 04:55:02
+Vivo V27,Vivo,6.0,64,Snapdragon 778G,2022,563,AED,Amazon AE,UAE,2025-05-23 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,Dimensity 9200,2023,1905,AED,Noon,UAE,2025-06-09 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,128,A16 Bionic,2022,777,AED,Amazon AE,UAE,2025-05-06 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,Dimensity 9200,2022,553,AED,Sharaf DG,UAE,2025-07-01 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,64,A16 Bionic,2021,419,AED,Amazon AE,UAE,2025-09-16 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,Exynos 2200,2021,1223,AED,Noon,UAE,2025-09-22 04:55:02
+Oppo Reno 10,Oppo,6.0,64,Snapdragon 8 Gen 2,2024,778,AED,Amazon AE,UAE,2025-05-25 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,256,A16 Bionic,2023,1684,AED,Jumbo Electronics,UAE,2026-02-25 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,1024,Snapdragon 778G,2021,2943,AED,Noon,UAE,2025-07-18 04:55:02
+Realme GT Neo 5,Realme,16.0,512,A16 Bionic,2021,1485,AED,Amazon AE,UAE,2025-08-13 04:55:02
+Samsung Galaxy A54,Samsung,8.0,128,Dimensity 9200,2022,947,AED,Noon,UAE,2026-01-18 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,128,Dimensity 9200,2021,586,AED,Noon,UAE,2025-03-23 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,,128,A16 Bionic,2022,910,AED,Amazon AE,UAE,2025-10-04 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,256,A16 Bionic,2021,1013,AED,Jumbo Electronics,UAE,2025-04-24 04:55:02
+Oppo A78,Oppo,4.0,128,Snapdragon 778G,2022,542,AED,Amazon AE,UAE,2025-11-01 04:55:02
+Realme GT Neo 5,Realme,6.0,128,A17 Pro,2024,888,AED,Amazon AE,UAE,2026-01-22 04:55:02
+Apple iPhone 14 Pro,Apple,6.0,128,A16 Bionic,2024,1292,AED,Jumbo Electronics,UAE,2026-01-09 04:55:02
+Realme 11 Pro+,Realme,4.0,64,Exynos 2200,2021,400,AED,Sharaf DG,UAE,2025-06-14 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,256,Snapdragon 778G,2021,1205,AED,Sharaf DG,UAE,2025-09-09 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,128,A16 Bionic,2022,976,AED,Noon,UAE,2025-05-03 04:55:02
+Vivo V27,Vivo,8.0,256,Snapdragon 8 Gen 2,2024,1535,AED,Sharaf DG,UAE,2025-12-18 04:55:02
+Realme GT Neo 5,Realme,16.0,1024,A17 Pro,2023,3838,AED,Noon,UAE,2025-12-02 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,A16 Bionic,2022,1630,AED,Noon,UAE,2025-06-15 04:55:02
+Realme GT Neo 5,Realme,12.0,1024,A16 Bionic,2023,3558,AED,Noon,UAE,2025-09-11 04:55:02
+Apple iPhone 15,Apple,16.0,1024,Dimensity 9200,2024,6532,AED,Sharaf DG,UAE,2025-05-24 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,Snapdragon 778G,2024,833,AED,Amazon AE,UAE,2026-01-01 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,256,Dimensity 9200,2024,2167,AED,Amazon AE,UAE,2026-02-27 04:55:02
+Vivo V27,Vivo,8.0,128,Dimensity 9200,2022,757,AED,Amazon AE,UAE,2025-07-25 04:55:02
+Vivo Y36,Vivo,8.0,256,Dimensity 9200,2023,1330,AED,Jumbo Electronics,UAE,2025-07-09 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,256,Exynos 2200,2023,1788,AED,Sharaf DG,UAE,2026-02-01 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,64,A16 Bionic,2024,595,AED,Jumbo Electronics,UAE,2025-12-22 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,128,Snapdragon 778G,2024,1780,AED,Sharaf DG,UAE,2025-03-17 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,128,Dimensity 9200,2022,651,AED,Amazon AE,UAE,2025-09-17 04:55:02
+Realme GT Neo 5,Realme,16.0,1024,Snapdragon 778G,2023,3724,AED,Amazon AE,UAE,2026-02-19 04:55:02
+Realme 11 Pro+,Realme,8.0,256,A16 Bionic,2023,1196,AED,Jumbo Electronics,UAE,2025-09-04 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,256,A16 Bionic,2023,1691,AED,Sharaf DG,UAE,2025-11-29 04:55:02
+Vivo X90 Pro,Vivo,8.0,128,Snapdragon 8 Gen 2,2023,917,AED,Amazon AE,UAE,2026-02-03 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,A17 Pro,2021,1039,AED,Sharaf DG,UAE,2025-05-01 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,128,Snapdragon 778G,2022,510,AED,Noon,UAE,2025-12-02 04:55:02
+Realme C55,Realme,16.0,1024,Snapdragon 8 Gen 2,2021,2201,AED,Noon,UAE,2025-10-17 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,Dimensity 9200,2021,495,AED,Sharaf DG,UAE,2025-06-15 04:55:02
+Apple iPhone 13,Apple,6.0,64,A17 Pro,2023,890,AED,Jumbo Electronics,UAE,2025-07-19 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,512,Snapdragon 778G,2024,2489,AED,Noon,UAE,2025-10-25 04:55:02
+Vivo V27,Vivo,6.0,64,Snapdragon 778G,2023,659,AED,Jumbo Electronics,UAE,2025-10-05 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,512,Dimensity 9200,2024,4595,AED,Amazon AE,UAE,2025-07-15 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Dimensity 9200,2024,504,AED,Noon,UAE,2025-07-02 04:55:02
+Realme C55,Realme,6.0,128,Exynos 2200,2024,852,AED,Noon,UAE,2025-11-19 04:55:02
+Samsung Galaxy Z Fold5,Samsung,6.0,64,Snapdragon 778G,2024,948,AED,Noon,UAE,2025-05-30 04:55:02
+Realme GT Neo 5,Realme,4.0,128,Snapdragon 8 Gen 2,2024,735,AED,Amazon AE,UAE,2025-12-28 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,128,Snapdragon 8 Gen 2,2022,1269,AED,Sharaf DG,UAE,2025-05-16 04:55:02
+Vivo Y36,Vivo,6.0,128,Exynos 2200,2023,832,AED,Sharaf DG,UAE,2026-02-04 04:55:02
+Apple iPhone 15,Apple,8.0,256,A16 Bionic,2021,1320,AED,Amazon AE,UAE,2025-05-12 04:55:02
+Samsung Galaxy A54,Samsung,4.0,128,A16 Bionic,2021,540,AED,Amazon AE,UAE,2025-12-01 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,128,Snapdragon 778G,2021,759,AED,Sharaf DG,UAE,2025-11-27 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Snapdragon 778G,2022,930,AED,Noon,UAE,2025-07-05 04:55:02
+Apple iPhone 13,Apple,12.0,256,A16 Bionic,2022,1897,AED,Sharaf DG,UAE,2025-10-22 04:55:02
+Samsung Galaxy S23,Samsung,6.0,128,A16 Bionic,2024,1289,AED,Noon,UAE,2026-01-14 04:55:02
+Samsung Galaxy S23,Samsung,16.0,512,A16 Bionic,2021,1909,AED,Sharaf DG,UAE,2025-07-25 04:55:02
+Oppo A78,Oppo,4.0,128,A17 Pro,2024,690,AED,Amazon AE,UAE,2025-07-14 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,A17 Pro,2021,400,AED,Sharaf DG,UAE,2025-08-05 04:55:02
+Oppo A78,Oppo,6.0,64,Exynos 2200,2024,695,AED,Amazon AE,UAE,2025-03-18 04:55:02
+Oppo A78,Oppo,8.0,256,Dimensity 9200,2022,993,AED,Noon,UAE,2025-05-11 04:55:02
+Oppo Reno 10,Oppo,12.0,1024,Snapdragon 778G,2023,3161,AED,Amazon AE,UAE,2025-08-20 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,Dimensity 9200,2023,813,AED,Sharaf DG,UAE,2026-03-07 04:55:02
+Vivo Y36,Vivo,12.0,1024,Dimensity 9200,2021,2068,AED,Jumbo Electronics,UAE,2026-01-19 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,128,Snapdragon 778G,2023,783,AED,Jumbo Electronics,UAE,2025-11-21 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,256,Snapdragon 8 Gen 2,2022,1255,AED,Jumbo Electronics,UAE,2025-10-05 04:55:02
+Samsung Galaxy A54,Samsung,8.0,128,Exynos 2200,2023,1319,AED,Jumbo Electronics,UAE,2025-05-04 04:55:02
+Oppo A78,Oppo,,512,Dimensity 9200,2024,3048,AED,Sharaf DG,UAE,2025-08-14 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,1024,Dimensity 9200,2024,6342,AED,Noon,UAE,2025-09-12 04:55:02
+Realme 11 Pro+,Realme,12.0,1024,Exynos 2200,2024,3834,AED,Sharaf DG,UAE,2025-11-30 04:55:02
+Apple iPhone 13,Apple,16.0,1024,Snapdragon 8 Gen 2,2023,6128,AED,Jumbo Electronics,UAE,2025-10-12 04:55:02
+Vivo V27,Vivo,6.0,128,A17 Pro,2023,716,AED,Amazon AE,UAE,2025-06-09 04:55:02
+Vivo X90 Pro,Vivo,4.0,128,Dimensity 9200,2022,475,AED,Jumbo Electronics,UAE,2025-07-15 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,128,A17 Pro,2024,1101,AED,Jumbo Electronics,UAE,2025-08-03 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,256,Exynos 2200,2022,2145,AED,Sharaf DG,UAE,2025-07-26 04:55:02
+Oppo Reno 10,Oppo,16.0,1024,A17 Pro,2021,2282,AED,Sharaf DG,UAE,2025-09-27 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,A16 Bionic,2021,400,AED,Sharaf DG,UAE,2026-03-14 04:55:02
+Vivo V27,Vivo,8.0,256,A17 Pro,2023,1215,AED,Jumbo Electronics,UAE,2025-08-03 04:55:02
+Vivo X90 Pro,Vivo,12.0,512,A17 Pro,2021,1528,AED,Jumbo Electronics,UAE,2025-07-08 04:55:02
+Vivo V27,Vivo,16.0,1024,Snapdragon 778G,2024,4324,AED,Noon,UAE,2025-05-25 04:55:02
+Vivo Y36,Vivo,4.0,64,Exynos 2200,2024,514,AED,Amazon AE,UAE,2025-12-13 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,Exynos 2200,2022,853,AED,Amazon AE,UAE,2025-11-21 04:55:02
+Apple iPhone 15,Apple,12.0,1024,Snapdragon 778G,2023,5169,AED,Jumbo Electronics,UAE,2025-09-09 04:55:02
+Realme GT Neo 5,Realme,16.0,1024,Snapdragon 8 Gen 2,2022,3005,AED,Amazon AE,UAE,2025-10-13 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,1024,Dimensity 9200,2022,2778,AED,Noon,UAE,2025-03-29 04:55:02
+Realme 11 Pro+,Realme,16.0,256,A16 Bionic,2021,1246,AED,Amazon AE,UAE,2025-07-02 04:55:02
+Oppo Reno 10,Oppo,8.0,256,Snapdragon 8 Gen 2,2024,1373,AED,Amazon AE,UAE,2025-08-31 04:55:02
+Xiaomi 13 Pro,Xiaomi,4.0,128,Snapdragon 8 Gen 2,2022,485,AED,Sharaf DG,UAE,2025-04-25 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,12.0,256,Exynos 2200,2023,1974,AED,Noon,UAE,2025-05-02 04:55:02
+Vivo Y36,Vivo,16.0,256,Snapdragon 8 Gen 2,2022,1538,AED,Sharaf DG,UAE,2026-01-09 04:55:02
+Vivo V27,Vivo,6.0,128,Snapdragon 8 Gen 2,2021,478,AED,Amazon AE,UAE,2025-11-26 04:55:02
+Oppo Reno 10,Oppo,4.0,64,Dimensity 9200,2023,482,AED,Sharaf DG,UAE,2025-10-26 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,Dimensity 9200,2023,972,AED,Sharaf DG,UAE,2025-06-06 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,128,A17 Pro,2024,879,AED,Noon,UAE,2025-11-15 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,128,A17 Pro,2021,562,AED,Jumbo Electronics,UAE,2025-11-13 04:55:02
+Oppo Reno 10,Oppo,16.0,1024,Exynos 2200,2024,4741,AED,Sharaf DG,UAE,2025-08-09 04:55:02
+Oppo Reno 10,Oppo,12.0,1024,Dimensity 9200,2021,2046,AED,Noon,UAE,2025-09-21 04:55:02
+Realme 11 Pro+,Realme,,128,Snapdragon 778G,2024,688,AED,Amazon AE,UAE,2025-10-27 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,1024,Dimensity 9200,2023,3435,AED,Amazon AE,UAE,2025-11-30 04:55:02
+Realme 11 Pro+,Realme,12.0,1024,Snapdragon 778G,2021,2035,AED,Jumbo Electronics,UAE,2025-10-11 04:55:02
+Oppo A78,Oppo,6.0,64,Snapdragon 778G,2022,560,AED,Sharaf DG,UAE,2025-11-19 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,A16 Bionic,2023,1019,AED,Amazon AE,UAE,2026-01-09 04:55:02
+Samsung Galaxy A54,Samsung,4.0,128,A17 Pro,2021,497,AED,Jumbo Electronics,UAE,2025-11-30 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,512,A16 Bionic,2021,1517,AED,Sharaf DG,UAE,2025-05-27 04:55:02
+Apple iPhone 14 Pro,Apple,6.0,128,Snapdragon 778G,2023,1193,AED,Amazon AE,UAE,2025-10-19 04:55:02
+Apple iPhone 13,Apple,16.0,512,Snapdragon 778G,2024,4590,AED,Noon,UAE,2025-06-04 04:55:02
+Realme 11 Pro+,Realme,6.0,64,Snapdragon 778G,2022,545,AED,Jumbo Electronics,UAE,2026-02-26 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,128,Dimensity 9200,2024,1785,AED,Sharaf DG,UAE,2026-03-10 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,128,A17 Pro,2022,533,AED,Sharaf DG,UAE,2025-06-03 04:55:02
+Vivo Y36,Vivo,8.0,256,Exynos 2200,2023,1288,AED,Jumbo Electronics,UAE,2025-10-14 04:55:02
+Samsung Galaxy A54,Samsung,16.0,256,Snapdragon 8 Gen 2,2022,1898,AED,Jumbo Electronics,UAE,2025-06-08 04:55:02
+Vivo V27,Vivo,16.0,1024,A17 Pro,2021,2595,AED,Noon,UAE,2025-05-06 04:55:02
+Apple iPhone 13,Apple,12.0,1024,Dimensity 9200,2023,5583,AED,Sharaf DG,UAE,2025-12-27 04:55:02
+Vivo Y36,Vivo,16.0,256,Exynos 2200,2022,1475,AED,Sharaf DG,UAE,2025-12-22 04:55:02
+Samsung Galaxy A54,Samsung,,256,Exynos 2200,2022,1364,AED,Sharaf DG,UAE,2025-10-25 04:55:02
+Vivo V27,Vivo,4.0,64,Exynos 2200,2022,400,AED,Jumbo Electronics,UAE,2025-11-30 04:55:02
+Samsung Galaxy S23,Samsung,8.0,128,Snapdragon 778G,2022,1043,AED,Sharaf DG,UAE,2025-03-24 04:55:02
+Apple iPhone 15,Apple,12.0,256,A17 Pro,2022,1940,AED,Noon,UAE,2026-02-14 04:55:02
+Realme GT Neo 5,Realme,6.0,128,A17 Pro,2024,842,AED,Sharaf DG,UAE,2025-09-09 04:55:02
+Samsung Galaxy S23,Samsung,12.0,256,Snapdragon 778G,2023,2151,AED,Sharaf DG,UAE,2026-01-28 04:55:02
+Apple iPhone 15,Apple,8.0,256,Snapdragon 778G,2023,1982,AED,Jumbo Electronics,UAE,2025-10-14 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,256,Exynos 2200,2021,1713,AED,Noon,UAE,2026-01-06 04:55:02
+Samsung Galaxy Z Fold5,Samsung,6.0,64,Snapdragon 8 Gen 2,2022,716,AED,Noon,UAE,2025-04-07 04:55:02
+Oppo Reno 10,Oppo,6.0,128,Dimensity 9200,2022,685,AED,Jumbo Electronics,UAE,2025-04-25 04:55:02
+Realme C55,Realme,16.0,1024,Snapdragon 8 Gen 2,2022,3344,AED,Noon,UAE,2025-10-06 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,64,Snapdragon 778G,2024,894,AED,Noon,UAE,2026-01-17 04:55:02
+Realme 11 Pro+,Realme,8.0,128,Snapdragon 778G,2024,1054,AED,Jumbo Electronics,UAE,2025-04-22 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,1024,Snapdragon 8 Gen 2,2022,2593,AED,Noon,UAE,2025-05-15 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,128,Snapdragon 8 Gen 2,2022,518,AED,Sharaf DG,UAE,2025-09-15 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,,256,Snapdragon 8 Gen 2,2023,1755,AED,Noon,UAE,2025-07-04 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,128,Snapdragon 778G,2022,834,AED,Jumbo Electronics,UAE,2025-11-17 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,A17 Pro,2024,6060,AED,Amazon AE,UAE,2025-11-07 04:55:02
+Vivo Y36,Vivo,6.0,64,Snapdragon 8 Gen 2,2021,412,AED,Amazon AE,UAE,2025-03-23 04:55:02
+Samsung Galaxy A54,Samsung,6.0,128,Dimensity 9200,2023,1028,AED,Jumbo Electronics,UAE,2025-08-23 04:55:02
+Apple iPhone 13,Apple,16.0,512,Exynos 2200,2022,2963,AED,Noon,UAE,2025-08-16 04:55:02
+Oppo A78,Oppo,6.0,128,Dimensity 9200,2023,705,AED,Amazon AE,UAE,2025-03-25 04:55:02
+Realme GT Neo 5,Realme,8.0,128,Dimensity 9200,2021,6630,AED,Noon,UAE,2025-09-28 04:55:02
+Oppo Reno 10,Oppo,4.0,128,Exynos 2200,2024,767,AED,Noon,UAE,2025-06-03 04:55:02
+Apple iPhone 13,Apple,8.0,256,Dimensity 9200,2023,1975,AED,Sharaf DG,UAE,2026-01-24 04:55:02
+Xiaomi Poco F5,Xiaomi,,128,A16 Bionic,2022,649,AED,Sharaf DG,UAE,2025-11-26 04:55:02
+Oppo Reno 10,Oppo,16.0,512,A17 Pro,2021,1735,AED,Jumbo Electronics,UAE,2026-02-08 04:55:02
+Realme GT Neo 5,Realme,12.0,1024,A16 Bionic,2022,2984,AED,Sharaf DG,UAE,2026-01-01 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,128,A16 Bionic,2023,918,AED,Jumbo Electronics,UAE,2026-03-13 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,Exynos 2200,2022,1530,AED,Amazon AE,UAE,2026-01-02 04:55:02
+Apple iPhone 15,Apple,6.0,128,Snapdragon 778G,2021,797,AED,Noon,UAE,2025-05-28 04:55:02
+Samsung Galaxy Z Fold5,Samsung,8.0,256,A16 Bionic,2024,2088,AED,Amazon AE,UAE,2026-01-08 04:55:02
+Vivo X90 Pro,Vivo,8.0,128,Dimensity 9200,2024,1093,AED,Amazon AE,UAE,2026-02-03 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,1024,A17 Pro,2022,31080,AED,Sharaf DG,UAE,2025-03-23 04:55:02
+Oppo A78,Oppo,6.0,128,Exynos 2200,2024,936,AED,Noon,UAE,2025-10-03 04:55:02
+Samsung Galaxy A54,Samsung,6.0,64,A16 Bionic,2024,942,AED,Amazon AE,UAE,2025-12-18 04:55:02
+Realme GT Neo 5,Realme,4.0,128,Exynos 2200,2024,681,AED,Jumbo Electronics,UAE,2025-08-22 04:55:02
+Vivo V27,Vivo,16.0,512,Dimensity 9200,2024,3063,AED,Jumbo Electronics,UAE,2025-07-15 04:55:02
+Vivo V27,Vivo,8.0,256,Snapdragon 778G,2022,1029,AED,Jumbo Electronics,UAE,2025-04-05 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,256,A16 Bionic,2024,3313,AED,Sharaf DG,UAE,2025-04-17 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,1024,Dimensity 9200,2024,5740,AED,Sharaf DG,UAE,2025-12-11 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,512,Dimensity 9200,2023,2708,AED,Jumbo Electronics,UAE,2025-07-12 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,6.0,128,A16 Bionic,2024,960,AED,Amazon AE,UAE,2025-12-13 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,256,Exynos 2200,2022,1562,AED,Jumbo Electronics,UAE,2025-11-03 04:55:02
+Realme GT Neo 5,Realme,12.0,256,Snapdragon 778G,2022,1233,AED,Sharaf DG,UAE,2025-07-28 04:55:02
+Samsung Galaxy S23,Samsung,4.0,128,Snapdragon 8 Gen 2,2024,865,AED,Noon,UAE,2025-09-30 04:55:02
+Oppo A78,Oppo,16.0,512,Snapdragon 778G,2023,2449,AED,Sharaf DG,UAE,2025-04-29 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,A16 Bionic,2024,901,AED,Jumbo Electronics,UAE,2026-03-03 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,512,Exynos 2200,2024,2538,AED,Noon,UAE,2025-05-10 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,128,A16 Bionic,2023,760,AED,Jumbo Electronics,UAE,2025-06-23 04:55:02
+Apple iPhone 15,Apple,16.0,512,Snapdragon 8 Gen 2,2021,2242,AED,Noon,UAE,2025-07-19 04:55:02
+Realme GT Neo 5,Realme,4.0,64,Snapdragon 778G,2023,435,AED,Amazon AE,UAE,2025-06-26 04:55:02
+Realme 11 Pro+,Realme,8.0,128,A17 Pro,2021,601,AED,Amazon AE,UAE,2025-06-26 04:55:02
+Realme C55,Realme,,256,A16 Bionic,2023,1733,AED,Sharaf DG,UAE,2025-12-19 04:55:02
+Apple iPhone 15,Apple,16.0,256,A16 Bionic,2021,1791,AED,Amazon AE,UAE,2025-10-31 04:55:02
+Samsung Galaxy S23,Samsung,6.0,64,Exynos 2200,2023,763,AED,Noon,UAE,2025-07-01 04:55:02
+Apple iPhone 15,Apple,16.0,512,Snapdragon 8 Gen 2,2022,3164,AED,Jumbo Electronics,UAE,2026-01-09 04:55:02
+Realme C55,Realme,16.0,256,Exynos 2200,2023,2025,AED,Sharaf DG,UAE,2025-07-12 04:55:02
+Apple iPhone 13,Apple,6.0,128,Snapdragon 778G,2021,784,AED,Noon,UAE,2025-06-26 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,64,Snapdragon 778G,2023,637,AED,Sharaf DG,UAE,2025-06-23 04:55:02
+Oppo A78,Oppo,16.0,256,Dimensity 9200,2021,1239,AED,Noon,UAE,2025-11-24 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,1024,Snapdragon 778G,2024,43370,AED,Noon,UAE,2025-07-24 04:55:02
+Vivo Y36,Vivo,16.0,1024,Snapdragon 8 Gen 2,2024,4646,AED,Jumbo Electronics,UAE,2025-11-09 04:55:02
+Samsung Galaxy A54,Samsung,16.0,256,Exynos 2200,2021,1491,AED,Sharaf DG,UAE,2025-12-30 04:55:02
+Realme GT Neo 5,Realme,4.0,64,A17 Pro,2021,400,AED,Jumbo Electronics,UAE,2025-04-30 04:55:02
+Samsung Galaxy A54,Samsung,4.0,64,Dimensity 9200,2022,519,AED,Noon,UAE,2025-05-01 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Snapdragon 778G,2021,400,AED,Jumbo Electronics,UAE,2025-09-01 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,1024,Dimensity 9200,2023,5919,AED,Jumbo Electronics,UAE,2025-12-08 04:55:02
+Vivo V27,Vivo,16.0,1024,Snapdragon 778G,2023,3408,AED,Jumbo Electronics,UAE,2025-04-15 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,Snapdragon 778G,2024,1692,AED,Sharaf DG,UAE,2025-12-30 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,256,Dimensity 9200,2024,1998,AED,Sharaf DG,UAE,2025-06-26 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,Snapdragon 8 Gen 2,2024,849,AED,Amazon AE,UAE,2025-04-04 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,256,Snapdragon 778G,2024,1999,AED,Amazon AE,UAE,2025-11-15 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,64,A17 Pro,2021,445,AED,Amazon AE,UAE,2025-09-23 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,128,A17 Pro,2024,1084,AED,Amazon AE,UAE,2025-12-22 04:55:02
+Realme C55,Realme,8.0,128,A17 Pro,2022,720,AED,Jumbo Electronics,UAE,2025-05-08 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,1024,Snapdragon 778G,2022,2800,AED,Jumbo Electronics,UAE,2025-11-11 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,A16 Bionic,2021,860,AED,Noon,UAE,2025-04-02 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,64,A17 Pro,2023,687,AED,Amazon AE,UAE,2025-08-08 04:55:02
+Vivo Y36,Vivo,8.0,256,A16 Bionic,2024,1516,AED,Amazon AE,UAE,2025-08-19 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,256,Exynos 2200,2024,1900,AED,Sharaf DG,UAE,2025-09-29 04:55:02
+Oppo A78,Oppo,16.0,512,Snapdragon 8 Gen 2,2023,2577,AED,Sharaf DG,UAE,2025-08-04 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,Dimensity 9200,2023,1231,AED,Jumbo Electronics,UAE,2025-11-11 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,64,Snapdragon 778G,2024,757,AED,Amazon AE,UAE,2025-09-22 04:55:02
+Oppo Reno 10,Oppo,12.0,512,A16 Bionic,2024,2643,AED,Jumbo Electronics,UAE,2026-01-10 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,128,Snapdragon 778G,2024,1000,AED,Jumbo Electronics,UAE,2025-07-12 04:55:02
+Vivo V27,Vivo,16.0,256,A17 Pro,2023,2030,AED,Amazon AE,UAE,2025-04-12 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,A17 Pro,2021,1154,AED,Sharaf DG,UAE,2025-10-27 04:55:02
+Realme 11 Pro+,Realme,6.0,128,Dimensity 9200,2023,717,AED,Sharaf DG,UAE,2025-07-26 04:55:02
+Vivo Y36,Vivo,12.0,256,A16 Bionic,2021,911,AED,Sharaf DG,UAE,2025-11-13 04:55:02
+Samsung Galaxy A54,Samsung,16.0,1024,Snapdragon 778G,2023,4908,AED,Jumbo Electronics,UAE,2025-05-29 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,512,Dimensity 9200,2022,1992,AED,Jumbo Electronics,UAE,2025-10-19 04:55:02
+Apple iPhone 14 Pro,Apple,12.0,1024,Exynos 2200,2024,5884,AED,Amazon AE,UAE,2025-06-27 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,256,A17 Pro,2023,3034,AED,Noon,UAE,2025-10-18 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,1024,Exynos 2200,2023,4715,AED,Amazon AE,UAE,2026-01-01 04:55:02
+Realme C55,Realme,6.0,128,Dimensity 9200,2024,848,AED,Sharaf DG,UAE,2025-10-18 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,256,Snapdragon 8 Gen 2,2021,1467,AED,Amazon AE,UAE,2025-10-27 04:55:02
+Apple iPhone 14 Pro,Apple,6.0,64,A17 Pro,2023,924,AED,Amazon AE,UAE,2025-03-23 04:55:02
+Apple iPhone 13,Apple,12.0,256,Dimensity 9200,2023,2402,AED,Noon,UAE,2025-10-14 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,1024,Snapdragon 778G,2023,5129,AED,Sharaf DG,UAE,2025-09-26 04:55:02
+Realme GT Neo 5,Realme,8.0,128,Snapdragon 778G,2021,562,AED,Amazon AE,UAE,2026-01-09 04:55:02
+Realme 11 Pro+,Realme,4.0,64,Snapdragon 8 Gen 2,2023,452,AED,Noon,UAE,2025-09-14 04:55:02
+Apple iPhone 13,Apple,4.0,128,Exynos 2200,2021,6280,AED,Amazon AE,UAE,2026-02-08 04:55:02
+Vivo Y36,Vivo,4.0,64,Exynos 2200,2023,466,AED,Jumbo Electronics,UAE,2025-05-04 04:55:02
+Oppo A78,Oppo,12.0,256,Dimensity 9200,2023,1582,AED,Jumbo Electronics,UAE,2025-09-05 04:55:02
+Samsung Galaxy S23,Samsung,6.0,64,Snapdragon 8 Gen 2,2022,660,AED,Amazon AE,UAE,2025-12-02 04:55:02
+Oppo A78,Oppo,6.0,128,A16 Bionic,2024,9770,AED,Amazon AE,UAE,2025-05-23 04:55:02
+Realme C55,Realme,6.0,64,Snapdragon 778G,2023,679,AED,Jumbo Electronics,UAE,2026-02-07 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,256,Exynos 2200,2023,2883,AED,Sharaf DG,UAE,2025-03-16 04:55:02
+Vivo X90 Pro,Vivo,4.0,64,Dimensity 9200,2022,400,AED,Amazon AE,UAE,2025-10-30 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,128,Snapdragon 778G,2021,834,AED,Jumbo Electronics,UAE,2025-09-13 04:55:02
+Vivo X90 Pro,Vivo,6.0,64,A16 Bionic,2024,769,AED,Sharaf DG,UAE,2025-09-07 04:55:02
+Realme C55,Realme,16.0,256,A17 Pro,2024,2122,AED,Noon,UAE,2025-05-03 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Snapdragon 778G,2022,400,AED,Noon,UAE,2025-06-26 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,A17 Pro,2021,545,AED,Amazon AE,UAE,2025-03-22 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,256,A16 Bionic,2022,1452,AED,Noon,UAE,2025-07-11 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,128,A16 Bionic,2024,1796,AED,Sharaf DG,UAE,2025-05-30 04:55:02
+Realme 11 Pro+,Realme,12.0,256,Exynos 2200,2021,1090,AED,Noon,UAE,2025-09-14 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,A17 Pro,2023,4543,AED,Jumbo Electronics,UAE,2026-03-06 04:55:02
+Oppo Reno 10,Oppo,16.0,1024,Snapdragon 8 Gen 2,2023,4109,AED,Sharaf DG,UAE,2025-03-30 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,128,A17 Pro,2023,683,AED,Amazon AE,UAE,2025-06-11 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,6.0,64,Snapdragon 8 Gen 2,2021,400,AED,Amazon AE,UAE,2025-03-17 04:55:02
+Realme C55,Realme,6.0,128,Dimensity 9200,2024,977,AED,Sharaf DG,UAE,2025-09-05 04:55:02
+Vivo V27,Vivo,4.0,128,Dimensity 9200,2024,724,AED,Noon,UAE,2025-12-14 04:55:02
+Samsung Galaxy S23,Samsung,16.0,512,Snapdragon 8 Gen 2,2022,2762,AED,Amazon AE,UAE,2025-07-09 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,128,A17 Pro,2022,676,AED,Sharaf DG,UAE,2026-02-14 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,256,A17 Pro,2024,2982,AED,Jumbo Electronics,UAE,2025-05-18 04:55:02
+Vivo V27,Vivo,16.0,1024,Dimensity 9200,2022,2914,AED,Jumbo Electronics,UAE,2026-02-27 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,Dimensity 9200,2023,1279,AED,Noon,UAE,2026-01-17 04:55:02
+Realme C55,Realme,6.0,64,Dimensity 9200,2024,681,AED,Amazon AE,UAE,2025-09-05 04:55:02
+Vivo V27,Vivo,4.0,64,Exynos 2200,2022,400,AED,Amazon AE,UAE,2026-03-10 04:55:02
+Realme 11 Pro+,Realme,12.0,512,A17 Pro,2024,2775,AED,Sharaf DG,UAE,2025-08-16 04:55:02
+Apple iPhone 15,Apple,8.0,128,A17 Pro,2022,1167,AED,Amazon AE,UAE,2025-03-29 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,Exynos 2200,2023,1705,AED,Noon,UAE,2025-04-02 04:55:02
+Oppo A78,Oppo,8.0,256,Dimensity 9200,2021,788,AED,Amazon AE,UAE,2025-08-12 04:55:02
+Apple iPhone 13,Apple,4.0,128,Dimensity 9200,2024,1089,AED,Amazon AE,UAE,2025-09-12 04:55:02
+Realme GT Neo 5,Realme,4.0,128,A16 Bionic,2021,400,AED,Amazon AE,UAE,2025-09-04 04:55:02
+Oppo Reno 10,Oppo,,128,A17 Pro,2021,470,AED,Jumbo Electronics,UAE,2025-11-26 04:55:02
+Samsung Galaxy S23,Samsung,,64,Snapdragon 778G,2022,684,AED,Amazon AE,UAE,2025-07-25 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,Snapdragon 778G,2021,593,AED,Jumbo Electronics,UAE,2025-10-18 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,256,A16 Bionic,2024,2273,AED,Sharaf DG,UAE,2025-08-05 04:55:02
+Oppo A78,Oppo,8.0,256,Dimensity 9200,2023,1182,AED,Amazon AE,UAE,2025-04-12 04:55:02
+Vivo V27,Vivo,16.0,256,Snapdragon 778G,2021,1097,AED,Amazon AE,UAE,2025-06-04 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,64,A16 Bionic,2023,756,AED,Noon,UAE,2025-11-17 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,256,A17 Pro,2022,1339,AED,Amazon AE,UAE,2025-04-03 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,512,A16 Bionic,2022,1649,AED,Amazon AE,UAE,2025-05-25 04:55:02
+Apple iPhone 15,Apple,12.0,1024,Dimensity 9200,2024,5740,AED,Sharaf DG,UAE,2025-09-23 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,64,A17 Pro,2021,466,AED,Noon,UAE,2025-05-09 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,256,A16 Bionic,2021,1154,AED,Amazon AE,UAE,2025-11-29 04:55:02
+Oppo Reno 10,Oppo,4.0,128,A16 Bionic,2022,525,AED,Amazon AE,UAE,2025-11-05 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,A16 Bionic,2022,400,AED,Noon,UAE,2026-02-14 04:55:02
+Xiaomi 13 Pro,Xiaomi,4.0,64,Dimensity 9200,2021,400,AED,Noon,UAE,2025-12-29 04:55:02
+Vivo V27,Vivo,6.0,64,A16 Bionic,2022,467,AED,Amazon AE,UAE,2026-01-01 04:55:02
+Oppo A78,Oppo,4.0,128,A16 Bionic,2022,558,AED,Jumbo Electronics,UAE,2025-06-23 04:55:02
+Vivo Y36,Vivo,6.0,64,Exynos 2200,2023,621,AED,Noon,UAE,2025-12-05 04:55:02
+Vivo V27,Vivo,4.0,64,Snapdragon 8 Gen 2,2021,400,AED,Jumbo Electronics,UAE,2026-02-08 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,512,A16 Bionic,2022,2126,AED,Sharaf DG,UAE,2025-05-12 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,256,A16 Bionic,2022,1586,AED,Sharaf DG,UAE,2025-11-08 04:55:02
+Realme 11 Pro+,Realme,4.0,64,A16 Bionic,2022,400,AED,Sharaf DG,UAE,2025-12-10 04:55:02
+Vivo V27,Vivo,4.0,128,A17 Pro,2023,660,AED,Amazon AE,UAE,2025-12-31 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,128,Dimensity 9200,2024,765,AED,Sharaf DG,UAE,2025-07-24 04:55:02
+Realme C55,Realme,16.0,256,Snapdragon 778G,2024,2355,AED,Amazon AE,UAE,2025-04-25 04:55:02
+Vivo V27,Vivo,8.0,128,A17 Pro,2022,715,AED,Jumbo Electronics,UAE,2025-12-21 04:55:02
+Vivo X90 Pro,Vivo,6.0,64,Snapdragon 8 Gen 2,2023,629,AED,Jumbo Electronics,UAE,2025-12-17 04:55:02
+Apple iPhone 15,Apple,6.0,64,Snapdragon 8 Gen 2,2022,779,AED,Jumbo Electronics,UAE,2025-07-20 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,1024,Snapdragon 778G,2024,3974,AED,Noon,UAE,2026-03-10 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,Snapdragon 8 Gen 2,2022,403,AED,Jumbo Electronics,UAE,2025-11-19 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,A17 Pro,2024,1337,AED,Jumbo Electronics,UAE,2025-11-22 04:55:02
+Realme C55,Realme,8.0,256,A16 Bionic,2021,794,AED,Sharaf DG,UAE,2025-03-21 04:55:02
+Vivo X90 Pro,Vivo,6.0,64,Dimensity 9200,2024,751,AED,Sharaf DG,UAE,2025-08-20 04:55:02
+Samsung Galaxy Z Fold5,Samsung,12.0,256,Snapdragon 778G,2023,1926,AED,Jumbo Electronics,UAE,2025-12-07 04:55:02
+Oppo A78,Oppo,12.0,256,A17 Pro,2024,1701,AED,Jumbo Electronics,UAE,2025-06-08 04:55:02
+Xiaomi 13 Pro,Xiaomi,,128,Dimensity 9200,2021,400,AED,Sharaf DG,UAE,2025-12-24 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,64,Dimensity 9200,2022,490,AED,Jumbo Electronics,UAE,2025-04-08 04:55:02
+Realme C55,Realme,16.0,1024,Snapdragon 778G,2023,4047,AED,Jumbo Electronics,UAE,2025-07-27 04:55:02
+Realme 11 Pro+,Realme,8.0,256,Snapdragon 8 Gen 2,2023,1323,AED,Noon,UAE,2025-11-05 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,256,A16 Bionic,2021,1231,AED,Amazon AE,UAE,2025-12-15 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,256,A17 Pro,2024,2149,AED,Jumbo Electronics,UAE,2025-06-08 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,A16 Bionic,2024,1388,AED,Jumbo Electronics,UAE,2025-10-29 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,Exynos 2200,2022,961,AED,Jumbo Electronics,UAE,2025-12-15 04:55:02
+Realme GT Neo 5,Realme,8.0,256,A17 Pro,2022,1031,AED,Sharaf DG,UAE,2025-04-10 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,64,A17 Pro,2022,400,AED,Sharaf DG,UAE,2025-03-29 04:55:02
+Realme GT Neo 5,Realme,16.0,512,Snapdragon 778G,2023,2278,AED,Noon,UAE,2025-12-10 04:55:02
+Realme GT Neo 5,Realme,16.0,256,Snapdragon 8 Gen 2,2022,1448,AED,Amazon AE,UAE,2025-11-19 04:55:02
+Apple iPhone 13,Apple,16.0,1024,Snapdragon 8 Gen 2,2023,5986,AED,Noon,UAE,2025-06-25 04:55:02
+Samsung Galaxy A54,Samsung,8.0,128,Snapdragon 8 Gen 2,2023,1114,AED,Noon,UAE,2025-08-25 04:55:02
+Vivo Y36,Vivo,4.0,64,A17 Pro,2023,502,AED,Sharaf DG,UAE,2026-03-01 04:55:02
+Oppo A78,Oppo,16.0,1024,Snapdragon 778G,2022,3035,AED,Jumbo Electronics,UAE,2026-02-21 04:55:02
+Samsung Galaxy S23,Samsung,12.0,1024,A16 Bionic,2024,4949,AED,Jumbo Electronics,UAE,2025-05-09 04:55:02
+Oppo Reno 10,Oppo,4.0,128,Snapdragon 8 Gen 2,2022,554,AED,Amazon AE,UAE,2025-10-27 04:55:02
+Apple iPhone 15,Apple,16.0,512,Snapdragon 778G,2021,2424,AED,Sharaf DG,UAE,2025-11-13 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Exynos 2200,2022,400,AED,Noon,UAE,2025-10-27 04:55:02
+Apple iPhone 13,Apple,16.0,1024,A17 Pro,2024,6330,AED,Jumbo Electronics,UAE,2025-05-03 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,512,Snapdragon 778G,2022,2057,AED,Jumbo Electronics,UAE,2025-09-09 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,Exynos 2200,2023,1836,AED,Jumbo Electronics,UAE,2025-12-01 04:55:02
+Realme GT Neo 5,Realme,4.0,128,Exynos 2200,2023,636,AED,Sharaf DG,UAE,2025-08-21 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,,512,Snapdragon 778G,2021,1969,AED,Amazon AE,UAE,2026-02-12 04:55:02
+Oppo A78,Oppo,4.0,128,Snapdragon 8 Gen 2,2021,400,AED,Sharaf DG,UAE,2025-08-25 04:55:02
+Oppo Reno 10,Oppo,4.0,128,Snapdragon 8 Gen 2,2021,408,AED,Sharaf DG,UAE,2025-10-28 04:55:02
+Realme GT Neo 5,Realme,4.0,64,A16 Bionic,2022,400,AED,Noon,UAE,2026-02-02 04:55:02
+Vivo V27,Vivo,16.0,256,Snapdragon 778G,2023,1808,AED,Sharaf DG,UAE,2026-02-16 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,64,Snapdragon 8 Gen 2,2024,708,AED,Amazon AE,UAE,2025-07-15 04:55:02
+Realme GT Neo 5,Realme,4.0,128,A16 Bionic,2024,771,AED,Amazon AE,UAE,2026-01-20 04:55:02
+Oppo Reno 10,Oppo,12.0,256,A16 Bionic,2022,1351,AED,Noon,UAE,2025-11-22 04:55:02
+Vivo V27,Vivo,6.0,128,Dimensity 9200,2022,682,AED,Jumbo Electronics,UAE,2025-08-28 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,,256,Dimensity 9200,2022,1297,AED,Noon,UAE,2025-05-14 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,4.0,128,Snapdragon 778G,2024,905,AED,Sharaf DG,UAE,2025-08-31 04:55:02
+Realme GT Neo 5,Realme,8.0,128,A16 Bionic,2023,1010,AED,Jumbo Electronics,UAE,2025-11-29 04:55:02
+Vivo V27,Vivo,8.0,256,A16 Bionic,2022,1069,AED,Jumbo Electronics,UAE,2025-10-17 04:55:02
+Realme 11 Pro+,Realme,16.0,512,A16 Bionic,2023,2356,AED,Noon,UAE,2025-12-18 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,256,A16 Bionic,2024,1358,AED,Noon,UAE,2025-05-04 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,Dimensity 9200,2021,400,AED,Noon,UAE,2026-02-03 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,256,A16 Bionic,2021,1239,AED,Noon,UAE,2025-07-21 04:55:02
+Samsung Galaxy S23,Samsung,8.0,256,Dimensity 9200,2023,1492,AED,Amazon AE,UAE,2025-08-16 04:55:02
+Realme C55,Realme,8.0,256,A17 Pro,2022,1032,AED,Noon,UAE,2026-02-27 04:55:02
+Samsung Galaxy A54,Samsung,,256,A16 Bionic,2022,1385,AED,Noon,UAE,2026-02-16 04:55:02
+Realme GT Neo 5,Realme,6.0,128,Snapdragon 778G,2021,478,AED,Sharaf DG,UAE,2026-03-02 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,Snapdragon 8 Gen 2,2023,4569,AED,Jumbo Electronics,UAE,2025-10-06 04:55:02
+Vivo V27,Vivo,12.0,256,A17 Pro,2023,1663,AED,Sharaf DG,UAE,2025-04-16 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,128,A16 Bionic,2023,7880,AED,Amazon AE,UAE,2025-11-28 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,64,Snapdragon 778G,2022,556,AED,Sharaf DG,UAE,2025-09-20 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,A17 Pro,2021,1280,AED,Sharaf DG,UAE,2025-07-19 04:55:02
+Realme C55,Realme,16.0,1024,Exynos 2200,2024,4227,AED,Sharaf DG,UAE,2025-06-17 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Snapdragon 8 Gen 2,2021,831,AED,Jumbo Electronics,UAE,2025-10-05 04:55:02
+Vivo X90 Pro,Vivo,4.0,128,A17 Pro,2024,685,AED,Jumbo Electronics,UAE,2025-03-14 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,128,Snapdragon 8 Gen 2,2021,490,AED,Jumbo Electronics,UAE,2025-06-05 04:55:02
+Realme GT Neo 5,Realme,8.0,256,A17 Pro,2022,1015,AED,Noon,UAE,2026-01-29 04:55:02
+Samsung Galaxy A54,Samsung,16.0,512,Snapdragon 778G,2022,2514,AED,Jumbo Electronics,UAE,2025-12-19 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,128,Exynos 2200,2024,1419,AED,Noon,UAE,2025-04-17 04:55:02
+Oppo Reno 10,Oppo,6.0,64,A17 Pro,2022,524,AED,Jumbo Electronics,UAE,2025-10-23 04:55:02
+Samsung Galaxy A54,Samsung,6.0,64,Dimensity 9200,2021,518,AED,Sharaf DG,UAE,2026-01-05 04:55:02
+Oppo A78,Oppo,6.0,128,Exynos 2200,2022,642,AED,Sharaf DG,UAE,2025-12-20 04:55:02
+Apple iPhone 15,Apple,,1024,Snapdragon 778G,2021,3455,AED,Jumbo Electronics,UAE,2025-10-01 04:55:02
+Vivo X90 Pro,Vivo,4.0,128,Snapdragon 778G,2023,577,AED,Sharaf DG,UAE,2025-12-14 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,256,Snapdragon 8 Gen 2,2023,1905,AED,Amazon AE,UAE,2025-10-19 04:55:02
+Xiaomi Poco F5,Xiaomi,,1024,Snapdragon 778G,2022,2586,AED,Sharaf DG,UAE,2025-07-14 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,64,Snapdragon 778G,2022,537,AED,Jumbo Electronics,UAE,2026-02-16 04:55:02
+Realme GT Neo 5,Realme,4.0,128,A16 Bionic,2024,753,AED,Amazon AE,UAE,2026-01-20 04:55:02
+Oppo A78,Oppo,4.0,128,A16 Bionic,2024,662,AED,Noon,UAE,2026-01-14 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,1024,A17 Pro,2023,5054,AED,Amazon AE,UAE,2025-09-03 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,128,Dimensity 9200,2022,802,AED,Noon,UAE,2025-10-03 04:55:02
+Oppo A78,Oppo,12.0,1024,Exynos 2200,2021,2064,AED,Jumbo Electronics,UAE,2025-09-02 04:55:02
+Realme GT Neo 5,Realme,8.0,256,A17 Pro,2022,1084,AED,Jumbo Electronics,UAE,2026-02-27 04:55:02
+Apple iPhone 13,Apple,16.0,256,A17 Pro,2023,2560,AED,Jumbo Electronics,UAE,2025-12-06 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Dimensity 9200,2022,1114,AED,Noon,UAE,2025-07-15 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,Exynos 2200,2023,764,AED,Amazon AE,UAE,2026-01-14 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,256,A17 Pro,2022,2133,AED,Noon,UAE,2025-09-17 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,64,A17 Pro,2021,400,AED,Jumbo Electronics,UAE,2026-03-08 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,Snapdragon 8 Gen 2,2023,643,AED,Amazon AE,UAE,2025-07-09 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,512,A17 Pro,2023,2058,AED,Amazon AE,UAE,2025-07-25 04:55:02
+Samsung Galaxy S23,Samsung,4.0,64,A16 Bionic,2022,466,AED,Amazon AE,UAE,2025-09-15 04:55:02
+Apple iPhone 13,Apple,4.0,64,A17 Pro,2021,4120,AED,Jumbo Electronics,UAE,2025-06-04 04:55:02
+Oppo Reno 10,Oppo,16.0,256,A16 Bionic,2023,1841,AED,Sharaf DG,UAE,2025-07-29 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,Dimensity 9200,2023,1414,AED,Sharaf DG,UAE,2025-11-24 04:55:02
+Oppo A78,Oppo,12.0,512,Exynos 2200,2023,2348,AED,Sharaf DG,UAE,2026-02-26 04:55:02
+Samsung Galaxy Z Fold5,Samsung,6.0,64,A16 Bionic,2021,575,AED,Jumbo Electronics,UAE,2025-05-30 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,128,Snapdragon 8 Gen 2,2024,790,AED,Sharaf DG,UAE,2025-07-30 04:55:02
+Realme GT Neo 5,Realme,,128,Snapdragon 778G,2024,1135,AED,Noon,UAE,2026-01-30 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Snapdragon 778G,2021,400,AED,Sharaf DG,UAE,2025-12-08 04:55:02
+Oppo Reno 10,Oppo,4.0,128,A16 Bionic,2023,643,AED,Jumbo Electronics,UAE,2025-08-31 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,Exynos 2200,2021,1308,AED,Jumbo Electronics,UAE,2025-06-04 04:55:02
+Vivo V27,Vivo,4.0,128,A16 Bionic,2021,400,AED,Amazon AE,UAE,2025-04-08 04:55:02
+Oppo Reno 10,Oppo,12.0,256,A16 Bionic,2023,1496,AED,Sharaf DG,UAE,2025-04-19 04:55:02
+Vivo V27,Vivo,,256,Snapdragon 8 Gen 2,2022,1666,AED,Amazon AE,UAE,2025-11-16 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,64,Snapdragon 8 Gen 2,2021,635,AED,Jumbo Electronics,UAE,2025-06-10 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,512,A16 Bionic,2023,3604,AED,Amazon AE,UAE,2025-07-15 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,64,A17 Pro,2021,400,AED,Noon,UAE,2025-07-30 04:55:02
+Apple iPhone 15,Apple,12.0,1024,Snapdragon 778G,2021,3139,AED,Noon,UAE,2025-08-26 04:55:02
+Vivo X90 Pro,Vivo,4.0,128,A16 Bionic,2021,400,AED,Jumbo Electronics,UAE,2026-03-11 04:55:02
+Realme GT Neo 5,Realme,6.0,64,Exynos 2200,2022,549,AED,Amazon AE,UAE,2025-05-31 04:55:02
+Samsung Galaxy S23,Samsung,4.0,128,A16 Bionic,2024,909,AED,Amazon AE,UAE,2026-03-02 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,Snapdragon 778G,2024,791,AED,Noon,UAE,2025-10-29 04:55:02
+Realme GT Neo 5,Realme,8.0,256,Dimensity 9200,2021,754,AED,Sharaf DG,UAE,2025-04-29 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,128,Dimensity 9200,2024,733,AED,Amazon AE,UAE,2025-08-09 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,256,A16 Bionic,2022,2116,AED,Sharaf DG,UAE,2025-10-31 04:55:02
+Samsung Galaxy S23,Samsung,8.0,256,Exynos 2200,2022,1254,AED,Sharaf DG,UAE,2025-06-21 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,1024,A16 Bionic,2021,2313,AED,Sharaf DG,UAE,2025-07-09 04:55:02
+Samsung Galaxy Z Fold5,Samsung,6.0,64,Snapdragon 778G,2023,739,AED,Jumbo Electronics,UAE,2025-07-02 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,128,Snapdragon 778G,2024,1670,AED,Amazon AE,UAE,2025-06-18 04:55:02
+Vivo V27,Vivo,4.0,64,Dimensity 9200,2021,400,AED,Jumbo Electronics,UAE,2025-12-26 04:55:02
+Apple iPhone 13,Apple,6.0,128,Dimensity 9200,2023,1241,AED,Sharaf DG,UAE,2025-08-20 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,512,Snapdragon 8 Gen 2,2024,4769,AED,Jumbo Electronics,UAE,2025-10-25 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,Dimensity 9200,2022,1690,AED,Jumbo Electronics,UAE,2025-10-05 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,1024,Dimensity 9200,2023,3935,AED,Noon,UAE,2025-09-29 04:55:02
+Realme C55,Realme,8.0,256,A16 Bionic,2021,742,AED,Amazon AE,UAE,2025-11-03 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,128,Snapdragon 8 Gen 2,2023,941,AED,Amazon AE,UAE,2025-05-04 04:55:02
+Vivo X90 Pro,Vivo,8.0,128,Snapdragon 8 Gen 2,2021,608,AED,Noon,UAE,2026-03-12 04:55:02
+Oppo A78,Oppo,6.0,128,Exynos 2200,2021,482,AED,Jumbo Electronics,UAE,2026-02-16 04:55:02
+Samsung Galaxy A54,Samsung,16.0,512,Snapdragon 778G,2024,3673,AED,Jumbo Electronics,UAE,2026-02-27 04:55:02
+Apple iPhone 13,Apple,6.0,64,A17 Pro,2023,974,AED,Jumbo Electronics,UAE,2025-06-16 04:55:02
+Samsung Galaxy A54,Samsung,12.0,1024,Snapdragon 778G,2022,4001,AED,Sharaf DG,UAE,2025-05-01 04:55:02
+Samsung Galaxy S23,Samsung,6.0,128,Snapdragon 8 Gen 2,2024,1102,AED,Jumbo Electronics,UAE,2026-02-22 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Exynos 2200,2024,1362,AED,Sharaf DG,UAE,2025-09-05 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,256,Snapdragon 8 Gen 2,2024,1960,AED,Sharaf DG,UAE,2026-03-10 04:55:02
+Samsung Galaxy S23,Samsung,6.0,64,Dimensity 9200,2024,891,AED,Amazon AE,UAE,2025-10-20 04:55:02
+Samsung Galaxy S23,Samsung,8.0,128,Exynos 2200,2023,1181,AED,Sharaf DG,UAE,2026-03-03 04:55:02
+Samsung Galaxy S23,Samsung,,256,Exynos 2200,2023,1649,AED,Sharaf DG,UAE,2025-12-08 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,128,Dimensity 9200,2021,549,AED,Jumbo Electronics,UAE,2025-09-05 04:55:02
+Realme 11 Pro+,Realme,12.0,512,A17 Pro,2022,1934,AED,Jumbo Electronics,UAE,2025-11-26 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,1024,Snapdragon 778G,2023,5271,AED,Jumbo Electronics,UAE,2025-04-11 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,Snapdragon 8 Gen 2,2021,400,AED,Amazon AE,UAE,2026-01-17 04:55:02
+Realme 11 Pro+,Realme,4.0,128,Dimensity 9200,2024,736,AED,Jumbo Electronics,UAE,2025-05-22 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,64,A16 Bionic,2023,691,AED,Amazon AE,UAE,2025-11-02 04:55:02
+Samsung Galaxy Z Fold5,Samsung,6.0,128,A16 Bionic,2024,1100,AED,Amazon AE,UAE,2025-06-27 04:55:02
+Vivo V27,Vivo,4.0,64,A16 Bionic,2021,400,AED,Amazon AE,UAE,2025-12-27 04:55:02
+Oppo Reno 10,Oppo,,64,Exynos 2200,2021,400,AED,Amazon AE,UAE,2025-08-02 04:55:02
+Realme C55,Realme,8.0,256,A17 Pro,2022,976,AED,Jumbo Electronics,UAE,2025-06-11 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,A16 Bionic,2022,1347,AED,Amazon AE,UAE,2026-01-26 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,12.0,512,A17 Pro,2021,1692,AED,Amazon AE,UAE,2025-10-29 04:55:02
+Vivo Y36,Vivo,8.0,128,Exynos 2200,2022,775,AED,Jumbo Electronics,UAE,2025-04-03 04:55:02
+Realme C55,Realme,16.0,1024,A17 Pro,2022,3331,AED,Noon,UAE,2025-07-28 04:55:02
+Apple iPhone 14 Pro,Apple,12.0,256,A16 Bionic,2023,2534,AED,Amazon AE,UAE,2025-06-12 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,512,Dimensity 9200,2021,2051,AED,Amazon AE,UAE,2025-04-17 04:55:02
+Realme GT Neo 5,Realme,4.0,64,Snapdragon 778G,2023,499,AED,Noon,UAE,2025-10-03 04:55:02
+Oppo A78,Oppo,12.0,1024,Snapdragon 8 Gen 2,2024,4273,AED,Amazon AE,UAE,2025-05-13 04:55:02
+Realme C55,Realme,6.0,128,Snapdragon 778G,2023,845,AED,Sharaf DG,UAE,2026-02-26 04:55:02
+Oppo Reno 10,Oppo,4.0,64,Dimensity 9200,2024,563,AED,Jumbo Electronics,UAE,2026-02-03 04:55:02
+Vivo V27,Vivo,4.0,128,Snapdragon 778G,2024,734,AED,Noon,UAE,2025-04-22 04:55:02
+Oppo A78,Oppo,6.0,64,A16 Bionic,2021,400,AED,Sharaf DG,UAE,2025-08-20 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,64,Snapdragon 778G,2022,4790,AED,Sharaf DG,UAE,2025-07-29 04:55:02
+Realme C55,Realme,6.0,64,Snapdragon 778G,2021,400,AED,Sharaf DG,UAE,2025-04-28 04:55:02
+Oppo A78,Oppo,16.0,256,Snapdragon 8 Gen 2,2024,2245,AED,Sharaf DG,UAE,2025-11-17 04:55:02
+Samsung Galaxy S23,Samsung,4.0,128,Exynos 2200,2022,669,AED,Noon,UAE,2025-06-21 04:55:02
+Apple iPhone 15,Apple,4.0,64,A17 Pro,2023,642,AED,Amazon AE,UAE,2025-12-28 04:55:02
+Realme GT Neo 5,Realme,16.0,256,Snapdragon 8 Gen 2,2024,2129,AED,Amazon AE,UAE,2025-11-12 04:55:02
+Realme 11 Pro+,Realme,4.0,128,Exynos 2200,2021,4000,AED,Noon,UAE,2025-07-03 04:55:02
+Realme C55,Realme,12.0,512,A16 Bionic,2023,2176,AED,Amazon AE,UAE,2025-07-06 04:55:02
+Realme GT Neo 5,Realme,,64,A16 Bionic,2023,492,AED,Amazon AE,UAE,2025-06-13 04:55:02
+Apple iPhone 15,Apple,4.0,128,Snapdragon 778G,2021,557,AED,Noon,UAE,2026-01-17 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,128,Snapdragon 778G,2021,882,AED,Jumbo Electronics,UAE,2025-10-23 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,64,A16 Bionic,2024,1088,AED,Noon,UAE,2025-09-01 04:55:02
+Apple iPhone 15,Apple,16.0,512,Exynos 2200,2024,4079,AED,Noon,UAE,2025-11-10 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,1024,A17 Pro,2021,3314,AED,Jumbo Electronics,UAE,2025-05-24 04:55:02
+Vivo Y36,Vivo,8.0,128,Snapdragon 8 Gen 2,2022,704,AED,Noon,UAE,2025-11-14 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,Exynos 2200,2022,3620,AED,Sharaf DG,UAE,2025-10-18 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,512,A16 Bionic,2021,1551,AED,Amazon AE,UAE,2026-02-17 04:55:02
+Samsung Galaxy S23,Samsung,16.0,256,Dimensity 9200,2022,2091,AED,Amazon AE,UAE,2025-05-20 04:55:02
+Oppo Reno 10,Oppo,4.0,128,Snapdragon 778G,2022,482,AED,Jumbo Electronics,UAE,2025-05-08 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,128,A17 Pro,2021,502,AED,Noon,UAE,2026-03-11 04:55:02
+Realme 11 Pro+,Realme,16.0,512,Dimensity 9200,2021,1635,AED,Noon,UAE,2026-01-30 04:55:02
+Apple iPhone 13,Apple,4.0,128,A17 Pro,2021,571,AED,Noon,UAE,2026-01-28 04:55:02
+Oppo Reno 10,Oppo,,256,Exynos 2200,2021,744,AED,Sharaf DG,UAE,2026-01-06 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,1024,Exynos 2200,2023,3726,AED,Jumbo Electronics,UAE,2025-07-28 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,64,A17 Pro,2022,703,AED,Noon,UAE,2025-08-21 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,12.0,1024,A16 Bionic,2022,3469,AED,Sharaf DG,UAE,2025-09-20 04:55:02
+Vivo Y36,Vivo,6.0,128,Dimensity 9200,2024,959,AED,Noon,UAE,2025-08-01 04:55:02
+Apple iPhone 13,Apple,16.0,1024,A17 Pro,2022,4796,AED,Amazon AE,UAE,2025-11-01 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,6.0,64,A16 Bionic,2024,673,AED,Noon,UAE,2025-03-17 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,1024,Snapdragon 8 Gen 2,2021,3378,AED,Amazon AE,UAE,2025-03-22 04:55:02
+Apple iPhone 15,Apple,4.0,128,Exynos 2200,2022,840,AED,Amazon AE,UAE,2025-10-27 04:55:02
+Oppo A78,Oppo,4.0,128,Exynos 2200,2022,531,AED,Sharaf DG,UAE,2025-10-06 04:55:02
+Oppo Reno 10,Oppo,12.0,512,Dimensity 9200,2024,2555,AED,Noon,UAE,2025-10-27 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,1024,Snapdragon 778G,2023,3374,AED,Amazon AE,UAE,2025-07-26 04:55:02
+Apple iPhone 15,Apple,16.0,1024,Dimensity 9200,2023,5604,AED,Sharaf DG,UAE,2025-07-13 04:55:02
+Realme C55,Realme,6.0,64,Snapdragon 778G,2022,505,AED,Jumbo Electronics,UAE,2025-06-26 04:55:02
+Realme C55,Realme,12.0,512,Exynos 2200,2021,1303,AED,Noon,UAE,2025-04-14 04:55:02
+Samsung Galaxy S23,Samsung,16.0,256,Snapdragon 8 Gen 2,2024,3094,AED,Jumbo Electronics,UAE,2026-01-19 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,128,Dimensity 9200,2022,922,AED,Amazon AE,UAE,2026-03-14 04:55:02
+Samsung Galaxy Z Fold5,Samsung,6.0,128,A17 Pro,2022,808,AED,Amazon AE,UAE,2025-07-28 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,128,Snapdragon 778G,2022,831,AED,Jumbo Electronics,UAE,2025-05-16 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,Exynos 2200,2022,782,AED,Amazon AE,UAE,2025-09-29 04:55:02
+Realme C55,Realme,12.0,256,A17 Pro,2022,1178,AED,Noon,UAE,2025-11-08 04:55:02
+Samsung Galaxy Z Fold5,Samsung,8.0,128,Snapdragon 778G,2024,1290,AED,Jumbo Electronics,UAE,2025-09-01 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Exynos 2200,2024,1550,AED,Jumbo Electronics,UAE,2025-04-25 04:55:02
+Realme GT Neo 5,Realme,12.0,256,A16 Bionic,2022,1185,AED,Sharaf DG,UAE,2026-02-10 04:55:02
+Oppo Reno 10,Oppo,6.0,128,Snapdragon 8 Gen 2,2022,658,AED,Jumbo Electronics,UAE,2025-10-02 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,256,Snapdragon 8 Gen 2,2024,3142,AED,Jumbo Electronics,UAE,2025-10-01 04:55:02
+Oppo Reno 10,Oppo,16.0,512,Snapdragon 778G,2024,2753,AED,Jumbo Electronics,UAE,2025-11-08 04:55:02
+Vivo Y36,Vivo,16.0,1024,A17 Pro,2023,3563,AED,Sharaf DG,UAE,2025-12-26 04:55:02
+Oppo Reno 10,Oppo,8.0,256,Snapdragon 8 Gen 2,2021,880,AED,Sharaf DG,UAE,2025-06-25 04:55:02
+Oppo Reno 10,Oppo,16.0,256,Exynos 2200,2023,1803,AED,Sharaf DG,UAE,2025-09-23 04:55:02
+Apple iPhone 14 Pro,Apple,4.0,128,A16 Bionic,2024,1008,AED,Amazon AE,UAE,2025-10-24 04:55:02
+Samsung Galaxy S23,Samsung,4.0,64,A17 Pro,2022,496,AED,Amazon AE,UAE,2025-08-22 04:55:02
+Oppo A78,Oppo,6.0,64,Snapdragon 778G,2021,421,AED,Amazon AE,UAE,2025-09-16 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,1024,Snapdragon 778G,2023,3403,AED,Jumbo Electronics,UAE,2025-04-26 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,512,Dimensity 9200,2024,2430,AED,Noon,UAE,2025-05-10 04:55:02
+Samsung Galaxy Z Fold5,Samsung,8.0,256,Dimensity 9200,2022,1417,AED,Amazon AE,UAE,2025-05-14 04:55:02
+Realme C55,Realme,8.0,256,Exynos 2200,2023,1168,AED,Noon,UAE,2025-06-28 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,128,Snapdragon 778G,2024,1143,AED,Noon,UAE,2025-08-05 04:55:02
+Realme GT Neo 5,Realme,12.0,256,A16 Bionic,2024,1968,AED,Sharaf DG,UAE,2025-10-03 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,Exynos 2200,2024,889,AED,Jumbo Electronics,UAE,2025-09-29 04:55:02
+Apple iPhone 15,Apple,,256,Snapdragon 8 Gen 2,2022,1655,AED,Sharaf DG,UAE,2025-09-11 04:55:02
+Realme C55,Realme,6.0,64,Exynos 2200,2023,597,AED,Noon,UAE,2025-09-20 04:55:02
+Oppo A78,Oppo,4.0,128,Dimensity 9200,2024,753,AED,Sharaf DG,UAE,2025-12-14 04:55:02
+Oppo A78,Oppo,12.0,256,Snapdragon 778G,2022,1287,AED,Jumbo Electronics,UAE,2025-12-20 04:55:02
+Realme GT Neo 5,Realme,16.0,1024,Snapdragon 778G,2022,3003,AED,Noon,UAE,2025-12-11 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,256,Snapdragon 8 Gen 2,2021,1768,AED,Jumbo Electronics,UAE,2025-12-12 04:55:02
+Oppo Reno 10,Oppo,4.0,64,Dimensity 9200,2023,450,AED,Jumbo Electronics,UAE,2025-05-22 04:55:02
+Realme C55,Realme,16.0,256,Snapdragon 778G,2024,2393,AED,Noon,UAE,2025-04-25 04:55:02
+Vivo V27,Vivo,6.0,64,Dimensity 9200,2021,420,AED,Noon,UAE,2025-12-18 04:55:02
+Vivo V27,Vivo,6.0,64,A17 Pro,2021,434,AED,Noon,UAE,2025-04-12 04:55:02
+Apple iPhone 13,Apple,6.0,64,Exynos 2200,2021,647,AED,Sharaf DG,UAE,2026-01-27 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,128,A16 Bionic,2022,697,AED,Amazon AE,UAE,2025-04-29 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,Snapdragon 8 Gen 2,2023,1729,AED,Amazon AE,UAE,2025-12-27 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,A17 Pro,2022,687,AED,Amazon AE,UAE,2026-01-21 04:55:02
+Apple iPhone 15,Apple,4.0,128,Exynos 2200,2023,851,AED,Sharaf DG,UAE,2025-07-20 04:55:02
+Vivo V27,Vivo,12.0,1024,Snapdragon 8 Gen 2,2024,4043,AED,Sharaf DG,UAE,2025-11-23 04:55:02
+Realme GT Neo 5,Realme,8.0,128,Dimensity 9200,2022,780,AED,Sharaf DG,UAE,2025-07-31 04:55:02
+Samsung Galaxy Z Fold5,Samsung,16.0,1024,Exynos 2200,2023,5325,AED,Sharaf DG,UAE,2025-06-15 04:55:02
+Apple iPhone 14 Pro,Apple,,128,A16 Bionic,2023,971,AED,Amazon AE,UAE,2025-12-16 04:55:02
+Samsung Galaxy Z Fold5,Samsung,12.0,512,Exynos 2200,2022,2292,AED,Amazon AE,UAE,2025-07-02 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,1024,Snapdragon 778G,2023,5125,AED,Amazon AE,UAE,2026-03-13 04:55:02
+Vivo X90 Pro,Vivo,6.0,128,A17 Pro,2022,658,AED,Noon,UAE,2025-06-02 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,1024,Dimensity 9200,2021,3586,AED,Amazon AE,UAE,2025-05-24 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,256,Snapdragon 778G,2021,816,AED,Amazon AE,UAE,2025-05-15 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,128,Snapdragon 778G,2022,963,AED,Amazon AE,UAE,2025-05-30 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,128,Snapdragon 8 Gen 2,2024,1066,AED,Jumbo Electronics,UAE,2025-12-25 04:55:02
+Realme C55,Realme,12.0,1024,A16 Bionic,2024,4408,AED,Sharaf DG,UAE,2025-08-25 04:55:02
+Realme 11 Pro+,Realme,8.0,128,Dimensity 9200,2022,764,AED,Sharaf DG,UAE,2025-08-22 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,12.0,1024,A17 Pro,2024,5676,AED,Noon,UAE,2026-01-08 04:55:02
+Realme GT Neo 5,Realme,4.0,64,Exynos 2200,2022,421,AED,Sharaf DG,UAE,2026-02-14 04:55:02
+Apple iPhone 14 Pro,Apple,6.0,128,A17 Pro,2022,924,AED,Amazon AE,UAE,2026-01-31 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,512,A16 Bionic,2023,2600,AED,Noon,UAE,2026-01-22 04:55:02
+Realme C55,Realme,8.0,256,A17 Pro,2023,1227,AED,Sharaf DG,UAE,2026-01-13 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,A16 Bionic,2021,400,AED,Sharaf DG,UAE,2025-09-04 04:55:02
+Xiaomi 13 Pro,Xiaomi,4.0,64,A17 Pro,2024,595,AED,Amazon AE,UAE,2026-01-01 04:55:02
+Oppo Reno 10,Oppo,4.0,64,Exynos 2200,2022,400,AED,Amazon AE,UAE,2025-12-05 04:55:02
+Oppo A78,Oppo,12.0,1024,Dimensity 9200,2022,2644,AED,Jumbo Electronics,UAE,2025-04-01 04:55:02
+Samsung Galaxy A54,Samsung,4.0,128,Exynos 2200,2024,966,AED,Amazon AE,UAE,2025-05-22 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,512,Dimensity 9200,2022,2144,AED,Amazon AE,UAE,2025-05-28 04:55:02
+Samsung Galaxy Z Fold5,Samsung,8.0,128,Snapdragon 8 Gen 2,2021,836,AED,Amazon AE,UAE,2025-11-07 04:55:02
+Realme 11 Pro+,Realme,12.0,1024,Exynos 2200,2023,3090,AED,Amazon AE,UAE,2025-09-01 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,512,Snapdragon 8 Gen 2,2022,2931,AED,Sharaf DG,UAE,2025-04-21 04:55:02
+Oppo A78,Oppo,4.0,64,Dimensity 9200,2023,488,AED,Sharaf DG,UAE,2025-07-10 04:55:02
+Realme GT Neo 5,Realme,12.0,256,Snapdragon 778G,2023,1629,AED,Noon,UAE,2025-12-04 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,Dimensity 9200,2022,1046,AED,Amazon AE,UAE,2025-12-28 04:55:02
+Vivo Y36,Vivo,8.0,256,A16 Bionic,2024,1436,AED,Noon,UAE,2025-12-22 04:55:02
+Vivo Y36,Vivo,6.0,128,A17 Pro,2024,858,AED,Jumbo Electronics,UAE,2025-08-02 04:55:02
+Apple iPhone 15,Apple,4.0,128,A17 Pro,2022,778,AED,Sharaf DG,UAE,2025-05-09 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Snapdragon 8 Gen 2,2021,400,AED,Noon,UAE,2025-08-12 04:55:02
+Samsung Galaxy S23,Samsung,6.0,64,Dimensity 9200,2021,533,AED,Jumbo Electronics,UAE,2025-09-28 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,Snapdragon 8 Gen 2,2022,1262,AED,Amazon AE,UAE,2025-09-14 04:55:02
+Vivo X90 Pro,Vivo,12.0,256,A16 Bionic,2023,1711,AED,Jumbo Electronics,UAE,2026-02-27 04:55:02
+Apple iPhone 15,Apple,16.0,256,Dimensity 9200,2024,3157,AED,Sharaf DG,UAE,2025-12-08 04:55:02
+Vivo X90 Pro,Vivo,4.0,128,Snapdragon 8 Gen 2,2023,593,AED,Amazon AE,UAE,2025-06-18 04:55:02
+Realme C55,Realme,6.0,128,A17 Pro,2021,484,AED,Amazon AE,UAE,2025-10-15 04:55:02
+Apple iPhone 14 Pro,Apple,12.0,256,A16 Bionic,2021,1370,AED,Sharaf DG,UAE,2025-06-24 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,128,Exynos 2200,2022,1207,AED,Noon,UAE,2025-06-28 04:55:02
+Samsung Galaxy Z Fold5,Samsung,12.0,256,Dimensity 9200,2022,1599,AED,Jumbo Electronics,UAE,2025-08-14 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,Exynos 2200,2022,1382,AED,Jumbo Electronics,UAE,2026-03-05 04:55:02
+Realme 11 Pro+,Realme,16.0,512,A17 Pro,2023,2669,AED,Amazon AE,UAE,2025-04-19 04:55:02
+Vivo Y36,Vivo,4.0,128,A16 Bionic,2022,463,AED,Amazon AE,UAE,2026-01-13 04:55:02
+Apple iPhone 15,Apple,4.0,64,Dimensity 9200,2024,902,AED,Jumbo Electronics,UAE,2025-04-26 04:55:02
+Vivo X90 Pro,Vivo,4.0,128,A16 Bionic,2022,542,AED,Jumbo Electronics,UAE,2025-10-06 04:55:02
+Realme C55,Realme,8.0,128,A17 Pro,2024,1073,AED,Jumbo Electronics,UAE,2025-07-01 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,256,A16 Bionic,2022,1692,AED,Sharaf DG,UAE,2025-10-09 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,64,Snapdragon 8 Gen 2,2021,412,AED,Amazon AE,UAE,2026-02-16 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,128,Snapdragon 778G,2021,583,AED,Jumbo Electronics,UAE,2025-08-09 04:55:02
+Oppo Reno 10,Oppo,8.0,128,A17 Pro,2024,1155,AED,Jumbo Electronics,UAE,2025-09-09 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,64,Dimensity 9200,2021,602,AED,Jumbo Electronics,UAE,2025-07-30 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,128,A16 Bionic,2023,1514,AED,Noon,UAE,2025-10-11 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,128,Dimensity 9200,2023,570,AED,Jumbo Electronics,UAE,2025-09-03 04:55:02
+Vivo X90 Pro,Vivo,16.0,512,Dimensity 9200,2024,3026,AED,Sharaf DG,UAE,2025-05-11 04:55:02
+Vivo Y36,Vivo,4.0,64,Snapdragon 778G,2021,4000,AED,Amazon AE,UAE,2025-07-28 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,256,Snapdragon 778G,2021,909,AED,Sharaf DG,UAE,2026-01-16 04:55:02
+Oppo Reno 10,Oppo,8.0,256,A16 Bionic,2021,789,AED,Jumbo Electronics,UAE,2025-12-25 04:55:02
+Samsung Galaxy A54,Samsung,8.0,128,A16 Bionic,2022,946,AED,Jumbo Electronics,UAE,2025-11-22 04:55:02
+Realme GT Neo 5,Realme,6.0,64,Exynos 2200,2023,631,AED,Sharaf DG,UAE,2025-06-03 04:55:02
+Vivo Y36,Vivo,4.0,64,A17 Pro,2024,538,AED,Noon,UAE,2025-12-04 04:55:02
+Samsung Galaxy S23,Samsung,6.0,64,Dimensity 9200,2024,1013,AED,Amazon AE,UAE,2025-07-03 04:55:02
+Apple iPhone 13,Apple,8.0,256,A17 Pro,2021,1140,AED,Amazon AE,UAE,2025-11-11 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,64,Snapdragon 8 Gen 2,2022,817,AED,Amazon AE,UAE,2025-06-03 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,64,Dimensity 9200,2021,400,AED,Amazon AE,UAE,2025-04-18 04:55:02
+Vivo X90 Pro,Vivo,12.0,1024,Snapdragon 8 Gen 2,2022,2607,AED,Jumbo Electronics,UAE,2026-02-11 04:55:02
+Oppo A78,Oppo,12.0,512,A16 Bionic,2021,1458,AED,Amazon AE,UAE,2025-08-22 04:55:02
+Apple iPhone 15,Apple,12.0,512,Dimensity 9200,2024,3840,AED,Noon,UAE,2026-01-03 04:55:02
+Vivo X90 Pro,Vivo,16.0,1024,A17 Pro,2023,3830,AED,Jumbo Electronics,UAE,2025-05-05 04:55:02
+Oppo Find X5 Pro,Oppo,,256,Snapdragon 778G,2023,1334,AED,Noon,UAE,2025-04-23 04:55:02
+Vivo Y36,Vivo,8.0,256,Exynos 2200,2024,1404,AED,Jumbo Electronics,UAE,2025-04-27 04:55:02
+Realme GT Neo 5,Realme,8.0,256,A16 Bionic,2021,735,AED,Sharaf DG,UAE,2025-04-16 04:55:02
+Oppo A78,Oppo,8.0,128,A16 Bionic,2023,1023,AED,Amazon AE,UAE,2025-11-01 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,Dimensity 9200,2024,722,AED,Sharaf DG,UAE,2025-11-12 04:55:02
+Samsung Galaxy S23,Samsung,12.0,256,Dimensity 9200,2024,2623,AED,Noon,UAE,2025-10-26 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,Exynos 2200,2024,2382,AED,Noon,UAE,2025-07-20 04:55:02
+Samsung Galaxy A54,Samsung,8.0,128,Snapdragon 778G,2024,1481,AED,Sharaf DG,UAE,2026-01-03 04:55:02
+Apple iPhone 15,Apple,6.0,128,A16 Bionic,2024,1455,AED,Amazon AE,UAE,2025-11-05 04:55:02
+Realme 11 Pro+,Realme,6.0,128,A16 Bionic,2024,849,AED,Noon,UAE,2025-09-21 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Snapdragon 778G,2023,566,AED,Sharaf DG,UAE,2025-08-11 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,256,Exynos 2200,2021,996,AED,Sharaf DG,UAE,2025-10-16 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,256,Exynos 2200,2022,1506,AED,Sharaf DG,UAE,2025-11-08 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,128,Snapdragon 8 Gen 2,2023,926,AED,Sharaf DG,UAE,2025-10-30 04:55:02
+Samsung Galaxy A54,Samsung,4.0,64,Snapdragon 8 Gen 2,2023,578,AED,Amazon AE,UAE,2025-11-21 04:55:02
+Realme GT Neo 5,Realme,12.0,256,Snapdragon 778G,2021,936,AED,Sharaf DG,UAE,2025-06-12 04:55:02
+Realme GT Neo 5,Realme,8.0,128,A17 Pro,2022,834,AED,Noon,UAE,2025-12-14 04:55:02
+Vivo Y36,Vivo,4.0,128,A17 Pro,2024,701,AED,Jumbo Electronics,UAE,2025-08-04 04:55:02
+Oppo Reno 10,Oppo,6.0,64,Dimensity 9200,2022,522,AED,Sharaf DG,UAE,2025-10-14 04:55:02
+Samsung Galaxy A54,Samsung,12.0,512,A17 Pro,2023,2947,AED,Amazon AE,UAE,2026-02-25 04:55:02
+Realme 11 Pro+,Realme,4.0,64,Dimensity 9200,2023,502,AED,Amazon AE,UAE,2025-10-17 04:55:02
+Xiaomi Poco F5,Xiaomi,16.0,256,A17 Pro,2023,1953,AED,Jumbo Electronics,UAE,2026-01-02 04:55:02
+Vivo V27,Vivo,8.0,128,A16 Bionic,2022,795,AED,Amazon AE,UAE,2025-09-23 04:55:02
+Apple iPhone 13,Apple,8.0,256,A17 Pro,2022,1424,AED,Amazon AE,UAE,2025-03-30 04:55:02
+Samsung Galaxy S23,Samsung,8.0,128,Dimensity 9200,2022,1100,AED,Sharaf DG,UAE,2025-04-06 04:55:02
+Oppo A78,Oppo,12.0,256,Snapdragon 778G,2022,1409,AED,Sharaf DG,UAE,2025-05-29 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Exynos 2200,2024,795,AED,Sharaf DG,UAE,2025-03-27 04:55:02
+Vivo X90 Pro,Vivo,8.0,128,Snapdragon 8 Gen 2,2022,755,AED,Jumbo Electronics,UAE,2025-09-30 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,512,A16 Bionic,2023,2286,AED,Noon,UAE,2025-06-27 04:55:02
+Vivo Y36,Vivo,6.0,64,Exynos 2200,2022,533,AED,Jumbo Electronics,UAE,2025-11-13 04:55:02
+Realme GT Neo 5,Realme,8.0,128,Snapdragon 778G,2021,554,AED,Amazon AE,UAE,2026-01-23 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,A16 Bionic,2023,1572,AED,Amazon AE,UAE,2025-07-03 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,1024,Snapdragon 8 Gen 2,2022,3649,AED,Noon,UAE,2026-01-18 04:55:02
+Vivo X90 Pro,Vivo,,64,Snapdragon 8 Gen 2,2021,400,AED,Jumbo Electronics,UAE,2025-10-03 04:55:02
+Oppo A78,Oppo,16.0,1024,A16 Bionic,2024,4074,AED,Amazon AE,UAE,2025-05-22 04:55:02
+Samsung Galaxy S23,Samsung,8.0,256,A16 Bionic,2024,2033,AED,Jumbo Electronics,UAE,2025-11-05 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,Dimensity 9200,2024,2081,AED,Jumbo Electronics,UAE,2026-02-18 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,64,A16 Bionic,2024,754,AED,Sharaf DG,UAE,2025-11-17 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,512,A16 Bionic,2022,2636,AED,Sharaf DG,UAE,2025-11-14 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,128,Snapdragon 778G,2022,712,AED,Noon,UAE,2025-09-16 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,1024,A17 Pro,2023,5998,AED,Amazon AE,UAE,2025-06-03 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,,128,Dimensity 9200,2023,599,AED,Amazon AE,UAE,2025-07-23 04:55:02
+Realme C55,Realme,,1024,A16 Bionic,2021,2014,AED,Noon,UAE,2025-10-28 04:55:02
+Apple iPhone 13,Apple,4.0,64,A16 Bionic,2022,547,AED,Amazon AE,UAE,2025-08-01 04:55:02
+Samsung Galaxy A54,Samsung,16.0,1024,Snapdragon 778G,2022,3891,AED,Amazon AE,UAE,2026-02-28 04:55:02
+Vivo X90 Pro,Vivo,16.0,1024,A17 Pro,2022,2834,AED,Amazon AE,UAE,2025-08-11 04:55:02
+Vivo V27,Vivo,8.0,128,Snapdragon 8 Gen 2,2022,712,AED,Sharaf DG,UAE,2025-04-12 04:55:02
+Vivo V27,Vivo,12.0,256,A16 Bionic,2024,1798,AED,Sharaf DG,UAE,2026-01-25 04:55:02
+Samsung Galaxy A54,Samsung,4.0,64,Snapdragon 8 Gen 2,2024,664,AED,Sharaf DG,UAE,2025-07-31 04:55:02
+Apple iPhone 15 Pro Max,Apple,4.0,128,Exynos 2200,2021,553,AED,Jumbo Electronics,UAE,2026-02-24 04:55:02
+Vivo Y36,Vivo,6.0,128,A17 Pro,2023,763,AED,Noon,UAE,2025-07-25 04:55:02
+Vivo Y36,Vivo,16.0,256,Snapdragon 8 Gen 2,2022,1532,AED,Sharaf DG,UAE,2025-09-16 04:55:02
+Oppo A78,Oppo,16.0,256,A17 Pro,2021,1128,AED,Sharaf DG,UAE,2025-03-19 04:55:02
+Realme 11 Pro+,Realme,16.0,256,A17 Pro,2024,2223,AED,Amazon AE,UAE,2025-08-15 04:55:02
+Realme C55,Realme,4.0,64,A17 Pro,2022,400,AED,Noon,UAE,2026-02-13 04:55:02
+Apple iPhone 15,Apple,16.0,1024,Snapdragon 778G,2021,3375,AED,Amazon AE,UAE,2025-05-26 04:55:02
+Realme 11 Pro+,Realme,16.0,512,Exynos 2200,2022,1866,AED,Sharaf DG,UAE,2025-04-10 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,128,Snapdragon 8 Gen 2,2021,400,AED,Sharaf DG,UAE,2026-03-06 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,128,Snapdragon 778G,2024,939,AED,Amazon AE,UAE,2025-10-06 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,128,Exynos 2200,2021,653,AED,Amazon AE,UAE,2025-12-06 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,256,Snapdragon 8 Gen 2,2024,1774,AED,Sharaf DG,UAE,2026-02-20 04:55:02
+Apple iPhone 13,Apple,6.0,128,A17 Pro,2021,702,AED,Jumbo Electronics,UAE,2025-09-04 04:55:02
+Samsung Galaxy S23,Samsung,16.0,256,Dimensity 9200,2022,1999,AED,Sharaf DG,UAE,2025-09-03 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,Exynos 2200,2021,3454,AED,Amazon AE,UAE,2025-11-27 04:55:02
+Apple iPhone 13,Apple,6.0,128,Snapdragon 8 Gen 2,2021,788,AED,Noon,UAE,2025-03-21 04:55:02
+Realme C55,Realme,8.0,128,Dimensity 9200,2022,695,AED,Amazon AE,UAE,2025-04-16 04:55:02
+Vivo V27,Vivo,6.0,64,A17 Pro,2021,412,AED,Amazon AE,UAE,2025-05-11 04:55:02
+Vivo Y36,Vivo,4.0,64,Dimensity 9200,2022,400,AED,Sharaf DG,UAE,2025-07-30 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,4.0,128,A16 Bionic,2024,1047,AED,Amazon AE,UAE,2025-09-13 04:55:02
+Vivo V27,Vivo,6.0,128,Dimensity 9200,2021,521,AED,Noon,UAE,2025-04-26 04:55:02
+Oppo Reno 10,Oppo,12.0,256,A16 Bionic,2021,954,AED,Noon,UAE,2025-03-15 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,128,Snapdragon 778G,2022,7510,AED,Sharaf DG,UAE,2025-11-25 04:55:02
+Vivo X90 Pro,Vivo,12.0,1024,A17 Pro,2024,4230,AED,Jumbo Electronics,UAE,2025-05-08 04:55:02
+Realme GT Neo 5,Realme,8.0,128,Snapdragon 8 Gen 2,2024,1016,AED,Jumbo Electronics,UAE,2025-10-28 04:55:02
+Realme C55,Realme,,128,Exynos 2200,2024,1025,AED,Sharaf DG,UAE,2026-01-24 04:55:02
+Apple iPhone 15,Apple,4.0,64,Snapdragon 8 Gen 2,2023,700,AED,Amazon AE,UAE,2025-06-10 04:55:02
+Oppo Reno 10,Oppo,16.0,256,A17 Pro,2022,1392,AED,Amazon AE,UAE,2025-08-26 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Snapdragon 778G,2023,648,AED,Amazon AE,UAE,2025-09-12 04:55:02
+Oppo Reno 10,Oppo,4.0,64,Exynos 2200,2022,410,AED,Amazon AE,UAE,2026-02-09 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,256,Dimensity 9200,2024,1784,AED,Amazon AE,UAE,2025-04-24 04:55:02
+Oppo Reno 10,Oppo,16.0,1024,Dimensity 9200,2024,4717,AED,Jumbo Electronics,UAE,2025-07-11 04:55:02
+Realme GT Neo 5,Realme,8.0,256,Exynos 2200,2022,953,AED,Sharaf DG,UAE,2025-03-22 04:55:02
+Vivo X90 Pro,Vivo,16.0,512,Snapdragon 8 Gen 2,2023,2265,AED,Amazon AE,UAE,2025-10-06 04:55:02
+Apple iPhone 13,Apple,6.0,128,A17 Pro,2024,1477,AED,Jumbo Electronics,UAE,2026-01-21 04:55:02
+Oppo Reno 10,Oppo,12.0,512,A16 Bionic,2023,2282,AED,Jumbo Electronics,UAE,2025-04-24 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,512,A16 Bionic,2023,2038,AED,Noon,UAE,2025-11-20 04:55:02
+Oppo Reno 10,Oppo,16.0,1024,Exynos 2200,2021,2381,AED,Sharaf DG,UAE,2025-12-30 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,1024,Snapdragon 8 Gen 2,2024,4573,AED,Amazon AE,UAE,2025-10-05 04:55:02
+Samsung Galaxy Z Fold5,Samsung,12.0,256,Dimensity 9200,2023,2034,AED,Noon,UAE,2025-07-07 04:55:02
+Samsung Galaxy S23,Samsung,12.0,256,Snapdragon 778G,2021,1319,AED,Sharaf DG,UAE,2025-09-16 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,128,Dimensity 9200,2023,682,AED,Noon,UAE,2026-01-08 04:55:02
+Vivo X90 Pro,Vivo,16.0,512,A16 Bionic,2021,1771,AED,Amazon AE,UAE,2026-02-13 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,256,Dimensity 9200,2021,1138,AED,Jumbo Electronics,UAE,2025-05-29 04:55:02
+Realme 11 Pro+,Realme,16.0,1024,A17 Pro,2024,4283,AED,Sharaf DG,UAE,2025-11-09 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,4.0,64,A16 Bionic,2022,475,AED,Sharaf DG,UAE,2025-10-03 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,A17 Pro,2024,576,AED,Amazon AE,UAE,2026-03-12 04:55:02
+Vivo X90 Pro,Vivo,12.0,512,Dimensity 9200,2022,1918,AED,Jumbo Electronics,UAE,2025-07-18 04:55:02
+Vivo V27,Vivo,4.0,128,Exynos 2200,2021,400,AED,Amazon AE,UAE,2026-01-19 04:55:02
+Realme C55,Realme,6.0,128,A17 Pro,2024,1007,AED,Sharaf DG,UAE,2025-05-24 04:55:02
+Realme 11 Pro+,Realme,8.0,128,A17 Pro,2021,657,AED,Amazon AE,UAE,2026-01-02 04:55:02
+Oppo Reno 10,Oppo,6.0,64,A16 Bionic,2023,667,AED,Sharaf DG,UAE,2025-05-07 04:55:02
+Samsung Galaxy Z Fold5,Samsung,12.0,512,Exynos 2200,2023,2821,AED,Amazon AE,UAE,2025-08-26 04:55:02
+Realme C55,Realme,16.0,1024,Exynos 2200,2024,4505,AED,Sharaf DG,UAE,2026-03-12 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,1024,A17 Pro,2022,2673,AED,Jumbo Electronics,UAE,2025-11-10 04:55:02
+Vivo Y36,Vivo,16.0,1024,A16 Bionic,2023,3520,AED,Noon,UAE,2025-06-13 04:55:02
+Realme 11 Pro+,Realme,12.0,256,A16 Bionic,2022,1221,AED,Amazon AE,UAE,2025-09-03 04:55:02
+Realme C55,Realme,4.0,64,Snapdragon 778G,2022,400,AED,Amazon AE,UAE,2025-05-30 04:55:02
+Oppo Reno 10,Oppo,4.0,128,Snapdragon 778G,2022,501,AED,Amazon AE,UAE,2026-02-06 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,Dimensity 9200,2021,1005,AED,Jumbo Electronics,UAE,2026-01-27 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,Exynos 2200,2024,1327,AED,Noon,UAE,2025-11-25 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,1024,Exynos 2200,2021,2261,AED,Amazon AE,UAE,2026-02-18 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,128,A16 Bionic,2021,587,AED,Sharaf DG,UAE,2025-03-24 04:55:02
+Vivo Y36,Vivo,8.0,128,Snapdragon 778G,2021,630,AED,Noon,UAE,2025-12-31 04:55:02
+Oppo A78,Oppo,16.0,256,Dimensity 9200,2021,1306,AED,Amazon AE,UAE,2026-03-07 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,512,A17 Pro,2024,4473,AED,Noon,UAE,2026-01-15 04:55:02
+Oppo Find X5 Pro,Oppo,16.0,512,A17 Pro,2024,2834,AED,Sharaf DG,UAE,2026-02-05 04:55:02
+Samsung Galaxy A54,Samsung,4.0,128,Exynos 2200,2022,647,AED,Jumbo Electronics,UAE,2025-08-01 04:55:02
+Realme C55,Realme,12.0,512,A17 Pro,2023,2007,AED,Noon,UAE,2026-03-01 04:55:02
+Vivo Y36,Vivo,12.0,1024,Snapdragon 8 Gen 2,2022,2891,AED,Sharaf DG,UAE,2025-10-18 04:55:02
+Samsung Galaxy Z Fold5,Samsung,12.0,512,Snapdragon 778G,2024,3469,AED,Sharaf DG,UAE,2025-05-08 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Snapdragon 8 Gen 2,2023,451,AED,Sharaf DG,UAE,2025-11-03 04:55:02
+Realme GT Neo 5,Realme,6.0,128,Snapdragon 778G,2023,736,AED,Jumbo Electronics,UAE,2025-09-18 04:55:02
+Vivo V27,Vivo,,256,A16 Bionic,2023,1368,AED,Amazon AE,UAE,2025-05-06 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,A17 Pro,2024,2300,AED,Sharaf DG,UAE,2025-08-07 04:55:02
+Samsung Galaxy S23,Samsung,16.0,256,Dimensity 9200,2023,2434,AED,Noon,UAE,2026-01-09 04:55:02
+Apple iPhone 13,Apple,6.0,64,Exynos 2200,2024,1108,AED,Noon,UAE,2025-07-02 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,16.0,1024,Exynos 2200,2021,2338,AED,Amazon AE,UAE,2025-04-25 04:55:02
+Realme 11 Pro+,Realme,12.0,512,Snapdragon 778G,2023,2274,AED,Noon,UAE,2025-12-08 04:55:02
+Apple iPhone 13,Apple,16.0,1024,Snapdragon 778G,2024,5977,AED,Sharaf DG,UAE,2025-05-26 04:55:02
+Apple iPhone 14 Pro,Apple,6.0,64,Snapdragon 778G,2022,720,AED,Noon,UAE,2025-04-25 04:55:02
+Vivo V27,Vivo,6.0,128,A16 Bionic,2024,981,AED,Amazon AE,UAE,2025-05-09 04:55:02
+Apple iPhone 15,Apple,12.0,256,Snapdragon 8 Gen 2,2024,3027,AED,Noon,UAE,2025-08-01 04:55:02
+Realme C55,Realme,12.0,512,A16 Bionic,2024,2422,AED,Sharaf DG,UAE,2025-12-05 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,512,Snapdragon 8 Gen 2,2024,2406,AED,Sharaf DG,UAE,2026-01-02 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,,256,A16 Bionic,2023,1543,AED,Noon,UAE,2025-12-14 04:55:02
+Oppo A78,Oppo,4.0,64,Snapdragon 778G,2023,471,AED,Sharaf DG,UAE,2025-03-22 04:55:02
+Samsung Galaxy S23,Samsung,4.0,128,Dimensity 9200,2023,782,AED,Noon,UAE,2025-06-12 04:55:02
+Apple iPhone 15,Apple,12.0,256,Dimensity 9200,2024,2715,AED,Noon,UAE,2025-12-24 04:55:02
+Vivo Y36,Vivo,16.0,512,A17 Pro,2024,2691,AED,Sharaf DG,UAE,2025-09-15 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,8.0,128,Snapdragon 778G,2021,813,AED,Jumbo Electronics,UAE,2025-11-08 04:55:02
+Oppo A78,Oppo,8.0,256,A16 Bionic,2022,966,AED,Jumbo Electronics,UAE,2025-11-14 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,256,Snapdragon 8 Gen 2,2021,1984,AED,Sharaf DG,UAE,2026-01-29 04:55:02
+Realme 11 Pro+,Realme,8.0,128,Exynos 2200,2024,997,AED,Amazon AE,UAE,2026-02-16 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,1024,Exynos 2200,2024,5963,AED,Amazon AE,UAE,2025-04-30 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,512,Dimensity 9200,2023,2266,AED,Noon,UAE,2025-06-21 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,128,A17 Pro,2021,633,AED,Noon,UAE,2025-04-03 04:55:02
+Oppo A78,Oppo,8.0,128,Snapdragon 778G,2022,770,AED,Amazon AE,UAE,2026-01-11 04:55:02
+Oppo A78,Oppo,12.0,512,Dimensity 9200,2022,1647,AED,Sharaf DG,UAE,2026-02-22 04:55:02
+Vivo V27,Vivo,4.0,64,Snapdragon 8 Gen 2,2023,428,AED,Noon,UAE,2025-12-06 04:55:02
+Vivo X90 Pro,Vivo,16.0,1024,Exynos 2200,2021,2545,AED,Sharaf DG,UAE,2025-05-26 04:55:02
+Realme GT Neo 5,Realme,16.0,256,Snapdragon 778G,2024,2301,AED,Amazon AE,UAE,2025-08-24 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,128,Exynos 2200,2021,427,AED,Sharaf DG,UAE,2025-12-08 04:55:02
+Oppo Reno 10,Oppo,,64,Snapdragon 8 Gen 2,2024,578,AED,Sharaf DG,UAE,2025-12-29 04:55:02
+Vivo Y36,Vivo,16.0,256,Snapdragon 778G,2024,2360,AED,Jumbo Electronics,UAE,2025-04-03 04:55:02
+Vivo V27,Vivo,16.0,512,Exynos 2200,2021,1494,AED,Amazon AE,UAE,2025-06-23 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,16.0,512,Snapdragon 8 Gen 2,2021,2101,AED,Noon,UAE,2025-03-28 04:55:02
+Xiaomi 13 Pro,Xiaomi,16.0,1024,A16 Bionic,2024,4196,AED,Jumbo Electronics,UAE,2025-11-13 04:55:02
+Oppo Reno 10,Oppo,12.0,512,A17 Pro,2024,2392,AED,Jumbo Electronics,UAE,2025-08-29 04:55:02
+Vivo Y36,Vivo,4.0,128,Snapdragon 778G,2023,681,AED,Sharaf DG,UAE,2025-05-08 04:55:02
+Realme GT Neo 5,Realme,6.0,64,Dimensity 9200,2022,492,AED,Jumbo Electronics,UAE,2025-11-08 04:55:02
+Samsung Galaxy S23,Samsung,16.0,1024,Exynos 2200,2022,3833,AED,Jumbo Electronics,UAE,2025-07-17 04:55:02
+Apple iPhone 13,Apple,16.0,256,Snapdragon 8 Gen 2,2021,1756,AED,Jumbo Electronics,UAE,2025-08-20 04:55:02
+Apple iPhone 15,Apple,12.0,512,A17 Pro,2023,3021,AED,Sharaf DG,UAE,2025-05-19 04:55:02
+Vivo X90 Pro,Vivo,16.0,1024,Snapdragon 778G,2022,2889,AED,Sharaf DG,UAE,2026-03-06 04:55:02
+Apple iPhone 15,Apple,12.0,256,A16 Bionic,2022,1903,AED,Noon,UAE,2025-12-20 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,12.0,256,A17 Pro,2022,1230,AED,Sharaf DG,UAE,2026-01-23 04:55:02
+Oppo Find X5 Pro,Oppo,12.0,512,Snapdragon 8 Gen 2,2023,2159,AED,Amazon AE,UAE,2025-11-20 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,Snapdragon 778G,2022,953,AED,Jumbo Electronics,UAE,2026-01-26 04:55:02
+Apple iPhone 14 Pro,Apple,12.0,256,Dimensity 9200,2024,2981,AED,Amazon AE,UAE,2025-11-15 04:55:02
+Apple iPhone 15,Apple,16.0,1024,Snapdragon 8 Gen 2,2023,5215,AED,Amazon AE,UAE,2025-11-11 04:55:02
+Apple iPhone 13,Apple,8.0,128,A16 Bionic,2021,911,AED,Noon,UAE,2025-10-17 04:55:02
+Realme C55,Realme,6.0,128,Snapdragon 8 Gen 2,2023,741,AED,Noon,UAE,2026-01-29 04:55:02
+Vivo V27,Vivo,16.0,512,Dimensity 9200,2021,1586,AED,Noon,UAE,2025-06-01 04:55:02
+Vivo X90 Pro,Vivo,16.0,512,Exynos 2200,2022,2217,AED,Amazon AE,UAE,2025-09-14 04:55:02
+Apple iPhone 13,Apple,8.0,128,A17 Pro,2021,936,AED,Amazon AE,UAE,2026-01-11 04:55:02
+Xiaomi Poco F5,Xiaomi,,512,A17 Pro,2023,2065,AED,Sharaf DG,UAE,2025-11-11 04:55:02
+Vivo X90 Pro,Vivo,16.0,256,A16 Bionic,2021,1105,AED,Amazon AE,UAE,2026-02-07 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,128,Snapdragon 8 Gen 2,2024,730,AED,Sharaf DG,UAE,2025-04-04 04:55:02
+Oppo A78,Oppo,16.0,256,Snapdragon 778G,2024,2020,AED,Sharaf DG,UAE,2025-09-01 04:55:02
+Samsung Galaxy A54,Samsung,4.0,128,Snapdragon 778G,2024,1013,AED,Noon,UAE,2025-09-22 04:55:02
+Samsung Galaxy A54,Samsung,8.0,128,A16 Bionic,2023,1325,AED,Jumbo Electronics,UAE,2025-06-21 04:55:02
+Apple iPhone 15,Apple,6.0,64,Snapdragon 778G,2021,611,AED,Sharaf DG,UAE,2025-03-19 04:55:02
+Apple iPhone 14 Pro,Apple,6.0,64,A16 Bionic,2021,652,AED,Amazon AE,UAE,2025-06-27 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,A17 Pro,2021,400,AED,Noon,UAE,2026-03-07 04:55:02
+Vivo Y36,Vivo,4.0,128,Snapdragon 778G,2024,666,AED,Sharaf DG,UAE,2025-07-19 04:55:02
+Vivo Y36,Vivo,4.0,128,A17 Pro,2024,715,AED,Amazon AE,UAE,2026-03-01 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,A16 Bionic,2024,2061,AED,Noon,UAE,2025-11-14 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,512,Snapdragon 778G,2024,4173,AED,Jumbo Electronics,UAE,2025-08-27 04:55:02
+Samsung Galaxy S23,Samsung,16.0,256,Snapdragon 778G,2022,1859,AED,Sharaf DG,UAE,2025-12-10 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,64,A16 Bionic,2023,636,AED,Sharaf DG,UAE,2025-11-13 04:55:02
+Samsung Galaxy A54,Samsung,12.0,1024,A17 Pro,2023,4527,AED,Sharaf DG,UAE,2025-04-07 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,128,Exynos 2200,2022,501,AED,Amazon AE,UAE,2026-01-03 04:55:02
+Realme C55,Realme,16.0,512,Snapdragon 8 Gen 2,2023,2735,AED,Noon,UAE,2026-02-21 04:55:02
+Realme C55,Realme,16.0,512,Dimensity 9200,2023,2358,AED,Jumbo Electronics,UAE,2025-10-21 04:55:02
+Realme GT Neo 5,Realme,,1024,Dimensity 9200,2021,2365,AED,Noon,UAE,2025-03-17 04:55:02
+Samsung Galaxy Z Fold5,Samsung,8.0,256,Exynos 2200,2021,10890,AED,Amazon AE,UAE,2025-10-26 04:55:02
+Vivo V27,Vivo,4.0,128,A16 Bionic,2023,624,AED,Sharaf DG,UAE,2026-01-31 04:55:02
+Vivo X90 Pro,Vivo,4.0,64,A17 Pro,2024,514,AED,Noon,UAE,2026-03-04 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,Exynos 2200,2024,738,AED,Sharaf DG,UAE,2026-01-15 04:55:02
+Realme 11 Pro+,Realme,8.0,128,Dimensity 9200,2023,984,AED,Jumbo Electronics,UAE,2026-03-06 04:55:02
+Realme C55,Realme,4.0,128,A16 Bionic,2023,566,AED,Amazon AE,UAE,2025-05-15 04:55:02
+Realme 11 Pro+,Realme,12.0,256,Exynos 2200,2023,1583,AED,Sharaf DG,UAE,2025-07-06 04:55:02
+Oppo A78,Oppo,16.0,256,Exynos 2200,2021,1188,AED,Amazon AE,UAE,2025-07-15 04:55:02
+Vivo X90 Pro,Vivo,6.0,64,Snapdragon 778G,2024,749,AED,Amazon AE,UAE,2025-08-29 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,Dimensity 9200,2021,861,AED,Noon,UAE,2025-08-13 04:55:02
+Realme GT Neo 5,Realme,8.0,256,A16 Bionic,2024,1480,AED,Noon,UAE,2025-07-05 04:55:02
+Realme C55,Realme,12.0,256,A16 Bionic,2022,1391,AED,Amazon AE,UAE,2026-01-06 04:55:02
+Samsung Galaxy S23,Samsung,6.0,128,A17 Pro,2021,702,AED,Noon,UAE,2025-08-12 04:55:02
+Realme C55,Realme,8.0,256,Exynos 2200,2021,839,AED,Sharaf DG,UAE,2025-10-26 04:55:02
+Samsung Galaxy S23,Samsung,6.0,128,Snapdragon 778G,2024,1228,AED,Noon,UAE,2026-03-04 04:55:02
+Apple iPhone 15 Pro Max,Apple,8.0,256,Snapdragon 778G,2022,1660,AED,Amazon AE,UAE,2025-11-15 04:55:02
+Oppo Find X5 Pro,Oppo,8.0,256,Dimensity 9200,2023,1326,AED,Noon,UAE,2025-08-03 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,128,A17 Pro,2021,499,AED,Amazon AE,UAE,2025-03-23 04:55:02
+Xiaomi Poco F5,Xiaomi,6.0,128,A16 Bionic,2024,901,AED,Sharaf DG,UAE,2025-04-14 04:55:02
+Oppo Find X5 Pro,Oppo,,256,Snapdragon 8 Gen 2,2021,821,AED,Noon,UAE,2025-03-24 04:55:02
+Oppo Reno 10,Oppo,6.0,64,A16 Bionic,2024,729,AED,Jumbo Electronics,UAE,2025-12-15 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,Snapdragon 778G,2023,857,AED,Jumbo Electronics,UAE,2025-04-09 04:55:02
+Vivo Y36,Vivo,6.0,64,Exynos 2200,2024,705,AED,Sharaf DG,UAE,2025-11-06 04:55:02
+Oppo A78,Oppo,12.0,256,A17 Pro,2022,1260,AED,Amazon AE,UAE,2025-05-31 04:55:02
+Realme C55,Realme,6.0,128,Dimensity 9200,2021,513,AED,Sharaf DG,UAE,2025-03-14 04:55:02
+Xiaomi 13 Pro,Xiaomi,4.0,64,A16 Bionic,2024,542,AED,Jumbo Electronics,UAE,2025-11-29 04:55:02
+Apple iPhone 15,Apple,8.0,128,Snapdragon 778G,2023,1387,AED,Jumbo Electronics,UAE,2025-06-01 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,4.0,64,Dimensity 9200,2023,666,AED,Noon,UAE,2025-07-29 04:55:02
+Apple iPhone 15 Pro Max,Apple,16.0,1024,Dimensity 9200,2023,5812,AED,Sharaf DG,UAE,2025-10-06 04:55:02
+Vivo Y36,Vivo,6.0,64,A17 Pro,2021,400,AED,Noon,UAE,2025-11-21 04:55:02
+Samsung Galaxy S23,Samsung,12.0,1024,A16 Bionic,2022,3823,AED,Amazon AE,UAE,2025-10-09 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Snapdragon 8 Gen 2,2021,400,AED,Sharaf DG,UAE,2025-10-29 04:55:02
+Apple iPhone 15,Apple,12.0,512,Snapdragon 778G,2024,4056,AED,Jumbo Electronics,UAE,2025-05-04 04:55:02
+Vivo Y36,Vivo,6.0,128,A16 Bionic,2021,506,AED,Sharaf DG,UAE,2025-05-17 04:55:02
+Vivo Y36,Vivo,16.0,1024,Dimensity 9200,2021,2434,AED,Noon,UAE,2025-04-29 04:55:02
+Apple iPhone 13,Apple,12.0,256,A17 Pro,2024,2544,AED,Jumbo Electronics,UAE,2025-09-07 04:55:02
+Vivo V27,Vivo,6.0,64,Snapdragon 778G,2024,669,AED,Jumbo Electronics,UAE,2025-08-14 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,6.0,64,A16 Bionic,2021,406,AED,Jumbo Electronics,UAE,2025-12-29 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,64,A17 Pro,2023,598,AED,Sharaf DG,UAE,2025-05-06 04:55:02
+Realme GT Neo 5,Realme,8.0,256,Exynos 2200,2023,1255,AED,Amazon AE,UAE,2025-08-20 04:55:02
+Vivo Y36,Vivo,8.0,128,Snapdragon 778G,2024,1186,AED,Sharaf DG,UAE,2025-09-04 04:55:02
+Realme 11 Pro+,Realme,4.0,128,Snapdragon 8 Gen 2,2024,779,AED,Amazon AE,UAE,2025-11-08 04:55:02
+Realme GT Neo 5,Realme,6.0,128,Snapdragon 8 Gen 2,2024,858,AED,Sharaf DG,UAE,2025-06-12 04:55:02
+Samsung Galaxy Z Fold5,Samsung,4.0,64,Exynos 2200,2023,618,AED,Jumbo Electronics,UAE,2025-11-16 04:55:02
+Samsung Galaxy S23,Samsung,6.0,64,A17 Pro,2022,620,AED,Noon,UAE,2025-11-16 04:55:02
+Samsung Galaxy A54,Samsung,12.0,256,Snapdragon 8 Gen 2,2023,2140,AED,Noon,UAE,2025-07-01 04:55:02
+Apple iPhone 15 Pro Max,Apple,6.0,128,A17 Pro,2024,1304,AED,Noon,UAE,2025-06-23 04:55:02
+Xiaomi 13 Pro,Xiaomi,12.0,256,Snapdragon 8 Gen 2,2021,1025,AED,Sharaf DG,UAE,2025-12-15 04:55:02
+Realme 11 Pro+,Realme,12.0,1024,Dimensity 9200,2022,2916,AED,Amazon AE,UAE,2026-03-05 04:55:02
+Realme C55,Realme,4.0,64,A16 Bionic,2021,400,AED,Sharaf DG,UAE,2025-09-13 04:55:02
+Realme GT Neo 5,Realme,6.0,128,Dimensity 9200,2022,601,AED,Jumbo Electronics,UAE,2026-02-26 04:55:02
+Xiaomi 13 Pro,Xiaomi,6.0,128,Snapdragon 778G,2023,745,AED,Jumbo Electronics,UAE,2025-09-09 04:55:02
+Realme GT Neo 5,Realme,16.0,512,Snapdragon 778G,2022,1998,AED,Jumbo Electronics,UAE,2026-02-16 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,256,A17 Pro,2021,873,AED,Noon,UAE,2026-01-12 04:55:02
+Apple iPhone 15 Pro Max,Apple,12.0,1024,Exynos 2200,2023,5455,AED,Amazon AE,UAE,2026-03-04 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Exynos 2200,2021,400,AED,Sharaf DG,UAE,2025-05-17 04:55:02
+Apple iPhone 15,Apple,,128,A17 Pro,2023,1014,AED,Jumbo Electronics,UAE,2025-08-08 04:55:02
+Apple iPhone 15,Apple,12.0,1024,Snapdragon 8 Gen 2,2024,6232,AED,Sharaf DG,UAE,2026-01-03 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,256,Exynos 2200,2023,1738,AED,Amazon AE,UAE,2025-08-27 04:55:02
+Realme 11 Pro+,Realme,4.0,64,A16 Bionic,2022,410,AED,Amazon AE,UAE,2025-05-04 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,4.0,64,Dimensity 9200,2022,406,AED,Jumbo Electronics,UAE,2025-11-27 04:55:02
+Apple iPhone 13,Apple,6.0,128,Snapdragon 778G,2023,1105,AED,Noon,UAE,2025-05-06 04:55:02
+Vivo X90 Pro,Vivo,,128,Snapdragon 8 Gen 2,2023,1009,AED,Noon,UAE,2025-09-02 04:55:02
+Xiaomi Poco F5,Xiaomi,4.0,64,Snapdragon 8 Gen 2,2024,572,AED,Amazon AE,UAE,2025-11-25 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,4.0,128,A17 Pro,2023,787,AED,Jumbo Electronics,UAE,2025-07-18 04:55:02
+Xiaomi Poco F5,Xiaomi,12.0,512,Exynos 2200,2021,1275,AED,Sharaf DG,UAE,2025-07-17 04:55:02
+Realme C55,Realme,6.0,128,Dimensity 9200,2022,643,AED,Sharaf DG,UAE,2025-08-13 04:55:02
+Vivo V27,Vivo,6.0,128,Dimensity 9200,2021,499,AED,Noon,UAE,2026-01-09 04:55:02
+Realme 11 Pro+,Realme,16.0,256,A16 Bionic,2022,1639,AED,Jumbo Electronics,UAE,2026-01-20 04:55:02
+Vivo X90 Pro,Vivo,12.0,512,Snapdragon 8 Gen 2,2022,1759,AED,Noon,UAE,2025-12-22 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,8.0,256,A17 Pro,2021,753,AED,Sharaf DG,UAE,2025-04-27 04:55:02
+Oppo Find X5 Pro,Oppo,6.0,64,Snapdragon 8 Gen 2,2023,589,AED,Amazon AE,UAE,2025-12-03 04:55:02
+Apple iPhone 15,Apple,,256,Dimensity 9200,2023,1732,AED,Jumbo Electronics,UAE,2025-11-29 04:55:02
+Vivo Y36,Vivo,4.0,64,A16 Bionic,2022,400,AED,Noon,UAE,2025-11-29 04:55:02
+Realme 11 Pro+,Realme,6.0,128,A16 Bionic,2024,1009,AED,Noon,UAE,2025-10-09 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Exynos 2200,2024,1322,AED,Amazon AE,UAE,2025-09-30 04:55:02
+Xiaomi 13 Pro,Xiaomi,8.0,128,A16 Bionic,2021,636,AED,Sharaf DG,UAE,2025-10-08 04:55:02
+Vivo V27,Vivo,4.0,64,Snapdragon 778G,2023,488,AED,Amazon AE,UAE,2026-03-01 04:55:02
+Xiaomi 13 Pro,Xiaomi,4.0,128,Snapdragon 778G,2022,500,AED,Amazon AE,UAE,2025-12-02 04:55:02
+Realme GT Neo 5,Realme,16.0,256,A16 Bionic,2024,2000,AED,Sharaf DG,UAE,2025-03-19 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,6.0,64,A17 Pro,2023,665,AED,Jumbo Electronics,UAE,2025-07-29 04:55:02
+Oppo Reno 10,Oppo,8.0,128,Dimensity 9200,2021,632,AED,Sharaf DG,UAE,2026-02-13 04:55:02
+Realme 11 Pro+,Realme,12.0,512,Snapdragon 8 Gen 2,2021,1418,AED,Sharaf DG,UAE,2025-09-03 04:55:02
+Apple iPhone 14 Pro,Apple,16.0,512,Exynos 2200,2024,4475,AED,Noon,UAE,2025-08-23 04:55:02
+Samsung Galaxy S24 Ultra,Samsung,6.0,64,Exynos 2200,2024,947,AED,Jumbo Electronics,UAE,2025-09-19 04:55:02
+Oppo Reno 10,Oppo,4.0,128,Snapdragon 8 Gen 2,2024,681,AED,Jumbo Electronics,UAE,2025-09-02 04:55:02
+Realme 11 Pro+,Realme,8.0,256,A17 Pro,2023,1127,AED,Sharaf DG,UAE,2025-04-06 04:55:02
+Xiaomi Redmi Note 12,Xiaomi,,128,Snapdragon 8 Gen 2,2023,977,AED,Jumbo Electronics,UAE,2025-12-11 04:55:02
+Realme C55,Realme,6.0,64,A16 Bionic,2021,400,AED,Sharaf DG,UAE,2025-09-15 04:55:02
+Realme GT Neo 5,Realme,6.0,64,Exynos 2200,2022,466,AED,Amazon AE,UAE,2025-11-06 04:55:02
+Realme C55,Realme,8.0,128,Exynos 2200,2024,1180,AED,Sharaf DG,UAE,2025-10-30 04:55:02
+Apple iPhone 14 Pro,Apple,8.0,128,Snapdragon 778G,2024,1664,AED,Noon,UAE,2025-09-11 04:55:02
+Xiaomi Poco F5,Xiaomi,8.0,256,Dimensity 9200,2021,758,AED,Amazon AE,UAE,2025-03-30 04:55:02
+Apple iPhone 13,Apple,8.0,256,Snapdragon 8 Gen 2,2021,1256,AED,Sharaf DG,UAE,2025-06-12 04:55:02
+Samsung Galaxy S23,Samsung,16.0,512,Exynos 2200,2024,4120,AED,Sharaf DG,UAE,2026-02-23 04:55:02
+Oppo A78,Oppo,12.0,1024,A16 Bionic,2022,2724,AED,Jumbo Electronics,UAE,2026-01-09 04:55:02
+Apple iPhone 15,Apple,16.0,512,A16 Bionic,2023,3878,AED,Jumbo Electronics,UAE,2025-08-16 04:55:02
+Oppo Find X5 Pro,Oppo,4.0,128,Snapdragon 778G,2024,707,AED,Jumbo Electronics,UAE,2025-05-31 04:55:02
+Oppo A78,Oppo,6.0,128,Snapdragon 778G,2022,693,AED,Amazon AE,UAE,2026-01-17 04:55:02
+Apple iPhone 13,Apple,8.0,256,Snapdragon 8 Gen 2,2022,1604,AED,Jumbo Electronics,UAE,2025-12-31 04:55:02
